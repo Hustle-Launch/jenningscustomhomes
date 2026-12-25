@@ -32,3 +32,30 @@ wp-cli.yml
 *.sql
 *.sql.gz
 *.sql.zip
+
+# Dependencies & build outputs
+node_modules/
+dist/
+.output/
+.nitro/
+.tanstack/
+.vite/
+.cache/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Local backend state, databases & scratch caches
+.convex/
+reference/
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+
+# Env & OS artifacts
+!.env.example
+.env.local
+.DS_Store
+Thumbs.db
