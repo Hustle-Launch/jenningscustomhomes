@@ -13,9 +13,20 @@
 
 /xmlrpc.php
 
-/.env
-/.env*
+.env
+.env.*
+!.env.example
+!.env.schema
+.envrc
+.varlock/
+.varlock-frozen-env*
+.dev.vars
+.dev.vars.*
 /*.ini
+*.key
+*.pem
+*.p12
+*.pfx
 
 wp-config.php
 wp-config*.php
@@ -31,7 +42,9 @@ wp-cli.yml
 
 *.sql
 *.sql.gz
+*.sql.bz2
 *.sql.zip
+*.bak
 
 # Dependencies & build outputs
 node_modules/
@@ -40,6 +53,7 @@ dist/
 .nitro/
 .tanstack/
 .vite/
+.wrangler/
 .cache/
 .turbo/
 coverage/
@@ -54,8 +68,6 @@ reference/
 *.sqlite3-shm
 *.db
 
-# Env & OS artifacts
-!.env.example
-.env.local
+# OS artifacts
 .DS_Store
 Thumbs.db

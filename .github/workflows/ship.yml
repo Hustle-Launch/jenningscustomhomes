@@ -1,0 +1,108 @@
+name: Ship
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      deploy_target:
+        description: Cloudflare Workers deploy mode
+        required: true
+        default: preview
+        type: choice
+        options:
+          - preview
+          - production
+
+concurrency:
+  group: ship-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  ship:
+    runs-on: blacksmith-4vcpu-ubuntu-2404
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Restore Bun cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.bun/install/cache
+          key: ${{ runner.os }}-bun-${{ hashFiles('**/bun.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-bun-
+
+      - name: Install dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Lint & Typecheck
+        run: bun run lint:check
+
+      - name: Run test suite
+        run: bun test
+
+      - name: Guard production branch target
+        env:
+          DEPLOY_TARGET: ${{ github.event.inputs.deploy_target || vars.DEPLOY_TARGET || 'preview' }}
+          GITHUB_REF: ${{ github.ref }}
+        run: |
+          if [ "$DEPLOY_TARGET" = "production" ] && [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "Refusing production deploy from non-main ref: $GITHUB_REF" >&2
+            exit 1
+          fi
+
+      - name: Build TanStack Start + Cloudflare Worker bundle
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VITE_APP_ENV: ${{ github.event.inputs.deploy_target || vars.DEPLOY_TARGET || 'preview' }}
+          FORM_DELIVERY_MODE: ${{ (github.event.inputs.deploy_target || vars.DEPLOY_TARGET || 'preview') == 'preview' && 'test' || (vars.FORM_DELIVERY_MODE || 'test') }}
+          TEST_RECIPIENT_EMAIL: ${{ secrets.TEST_RECIPIENT_EMAIL }}
+          CLIENT_RECIPIENT_EMAIL: ${{ vars.CLIENT_RECIPIENT_EMAIL || 'sam@jenningscustomhomes.com' }}
+          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL || 'notify@uncap.us' }}
+          CONVEX_URL: ${{ secrets.CONVEX_URL }}
+          CONVEX_INGEST_SECRET: ${{ secrets.CONVEX_INGEST_SECRET }}
+          FORM_HMAC_SECRET: ${{ secrets.FORM_HMAC_SECRET }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          VITE_SENTRY_DSN: ${{ secrets.VITE_SENTRY_DSN }}
+          VITE_POSTHOG_KEY: ${{ secrets.VITE_POSTHOG_KEY }}
+          VITE_POSTHOG_HOST: ${{ vars.VITE_POSTHOG_HOST || 'https://us.i.posthog.com' }}
+        run: |
+          if [ -z "${CLOUDFLARE_API_TOKEN:-}" ]; then
+            echo "CLOUDFLARE_API_TOKEN not set; skipping production/preview build."
+            exit 0
+          fi
+          bunx vp -C . build
+
+      - name: Deploy to Cloudflare Workers (when CLOUDFLARE_API_TOKEN is configured)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          VITE_APP_ENV: ${{ github.event.inputs.deploy_target || vars.DEPLOY_TARGET || 'preview' }}
+          FORM_DELIVERY_MODE: ${{ (github.event.inputs.deploy_target || vars.DEPLOY_TARGET || 'preview') == 'preview' && 'test' || (vars.FORM_DELIVERY_MODE || 'test') }}
+          TEST_RECIPIENT_EMAIL: ${{ secrets.TEST_RECIPIENT_EMAIL }}
+          CLIENT_RECIPIENT_EMAIL: ${{ vars.CLIENT_RECIPIENT_EMAIL || 'sam@jenningscustomhomes.com' }}
+          RESEND_FROM_EMAIL: ${{ vars.RESEND_FROM_EMAIL || 'notify@uncap.us' }}
+          CONVEX_URL: ${{ secrets.CONVEX_URL }}
+          CONVEX_INGEST_SECRET: ${{ secrets.CONVEX_INGEST_SECRET }}
+          FORM_HMAC_SECRET: ${{ secrets.FORM_HMAC_SECRET }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          VITE_SENTRY_DSN: ${{ secrets.VITE_SENTRY_DSN }}
+          VITE_POSTHOG_KEY: ${{ secrets.VITE_POSTHOG_KEY }}
+          VITE_POSTHOG_HOST: ${{ vars.VITE_POSTHOG_HOST || 'https://us.i.posthog.com' }}
+        run: |
+          if [ -z "${CLOUDFLARE_API_TOKEN:-}" ]; then
+            echo "CLOUDFLARE_API_TOKEN not set; skipping deploy."
+            exit 0
+          fi
+          bunx varlock-wrangler deploy

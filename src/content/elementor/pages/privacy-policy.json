@@ -1,0 +1,75 @@
+{
+  "documentId": "wp-page:11",
+  "postId": 11,
+  "slug": "privacy-policy",
+  "title": "Privacy Policy",
+  "docType": "wp-page",
+  "kitId": 4,
+  "sourceMode": "live-dom",
+  "pageSettings": {
+    "template": "default"
+  },
+  "seo": {
+    "title": "Privacy Policy – Jennings Custom Homes",
+    "description": "",
+    "sourcePlugin": "live-dom"
+  },
+  "elements": [
+    {
+      "id": "privacy-policy_container",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed"
+      },
+      "cssClasses": [
+        "e-con",
+        "e-flex",
+        "e-con-boxed",
+        "e-parent",
+        "wp-standard-page"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"privacy-policy_container\"]",
+          "declarations": "--padding-top:1em;--padding-bottom:1em;--padding-left:10px;--padding-right:10px;--gap:0.5em"
+        }
+      ],
+      "elements": [
+        {
+          "id": "privacy-policy_h1",
+          "elType": "widget",
+          "widgetType": "heading",
+          "skin": "default",
+          "settings": {
+            "title": "Privacy Policy",
+            "header_size": "h1"
+          },
+          "cssClasses": [
+            "elementor-widget",
+            "elementor-widget-heading"
+          ],
+          "scopedCss": [],
+          "elements": []
+        },
+        {
+          "id": "privacy-policy_body",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "skin": "default",
+          "settings": {
+            "editor": "<h2 class=\"wp-block-heading\">Who we are</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">Our website address is: https://jch.hustlelaunch.com.</p>\r\n\r\n\r\n\r\n<h2 class=\"wp-block-heading\">Comments</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">We don&#8217;t accept public comments.</p>\r\n\r\n\r\n\r\n<h2 class=\"wp-block-heading\">Media</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">We don&#8217;t accept file uploads.</p>\r\n\r\n\r\n\r\n<h2 class=\"wp-block-heading\">Cookies</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">We use cookies to improve your experience.</p>\r\n<p>We use third-party services for tracking usage to make future improvements that may also use cookies.</p>\r\n\r\n\r\n\r\n<h2 class=\"wp-block-heading\">Embedded content from other websites</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">This  site may include embedded content (e.g. videos, images, articles, etc.).</p>\r\n<p>Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.</p>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.</p>\r\n\r\n\r\n\r\n<h2 class=\"wp-block-heading\">Who we share your data with</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">The data we collect will be used internally for the purposes of conducting business and shared outside our organizations with affiliates, partners and third party service providers as needed.</p>\r\n\r\n\r\n\r\n<h2 class=\"wp-block-heading\">How long we retain your data</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">All data collected is retained indefinitely.</p>\r\n<h2>What rights you have over your data</h2>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">You can request to receive an exported file of the personal data we hold about you, including any data you have provided to us.</p>\r\n<p>You can also request that we erase any personal data we hold about you.</p>\r\n<p>This does not include any data we are obliged to keep for administrative, legal, or security purposes.</p>\r\n\r\n<p>&nbsp;</p>"
+          },
+          "cssClasses": [
+            "elementor-widget",
+            "elementor-widget-text-editor"
+          ],
+          "scopedCss": [],
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "scopedCss": []
+}

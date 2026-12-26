@@ -1,0 +1,572 @@
+/* @hustle-launch/elementor-react base styles & Elementor breakpoints */
+
+/* Declare broader variants first so narrower variants win in Tailwind v4 source order */
+@custom-variant e-tablet-down (@media (max-width: 1024px));
+@custom-variant e-tablet-up (@media (min-width: 768px));
+@custom-variant e-desktop (@media (min-width: 1025px));
+@custom-variant e-tablet (@media (min-width: 768px) and (max-width: 1024px));
+@custom-variant e-mobile (@media (max-width: 767px));
+
+@layer properties, theme, base, components, utilities, elementor-overrides;
+
+@layer base {
+  :where(.elementor-kit) {
+    color: var(--e-global-color-text, #444444);
+    font-family: var(
+      --e-kit-font-family,
+      "Helvetica Neue",
+      Helvetica,
+      Arial,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif
+    );
+    font-size: var(--e-kit-font-size, 18px);
+    font-weight: var(--e-global-typography-text-font-weight, 300);
+    line-height: var(--e-kit-line-height, 1.5);
+  }
+
+  /* Element tags outside :where() yield (0,0,1) specificity so Kit defaults beat Tailwind Preflight by source order inside @layer base while still yielding to all components/utilities/overrides */
+  :where(.elementor-kit) p {
+    margin-block-end: var(--e-kit-paragraph-spacing, 1.3em);
+  }
+
+  :where(.elementor-kit) p:last-child {
+    margin-block-end: 0;
+  }
+
+  :where(.elementor-kit) a {
+    color: var(--e-kit-link-color, var(--e-global-color-accent, currentColor));
+    font-family: var(--e-kit-link-font-family, inherit);
+    text-decoration: none;
+  }
+
+  :where(.elementor-kit) h1 {
+    color: var(--e-kit-heading-color, inherit);
+    font-family: var(--e-kit-heading-font-family, inherit);
+    font-size: var(--e-kit-h1-size, 2em);
+    font-weight: var(--e-global-typography-primary-font-weight, 300);
+    line-height: var(--e-kit-line-height, 1.2);
+  }
+
+  :where(.elementor-kit) h2 {
+    color: var(--e-kit-heading-color, inherit);
+    font-family: var(--e-kit-heading-font-family, inherit);
+    font-size: var(--e-kit-h2-size, 1.8em);
+    font-weight: var(--e-global-typography-primary-font-weight, 300);
+    line-height: var(--e-kit-line-height, 1.25);
+  }
+
+  :where(.elementor-kit) h3 {
+    color: var(--e-kit-heading-color, inherit);
+    font-family: var(--e-kit-heading-font-family, inherit);
+    font-size: var(--e-kit-h3-size, 1.6em);
+    font-weight: var(--e-global-typography-primary-font-weight, 300);
+    line-height: var(--e-kit-line-height, 1.3);
+  }
+
+  :where(.elementor-kit) h4 {
+    color: var(--e-kit-heading-color, inherit);
+    font-family: var(--e-kit-heading-font-family, inherit);
+    font-size: var(--e-kit-h4-size, 1.4em);
+    line-height: var(--e-kit-line-height, 1.3);
+  }
+
+  :where(.elementor-kit) h5 {
+    color: var(--e-kit-heading-color, inherit);
+    font-family: var(--e-kit-heading-font-family, inherit);
+    font-size: var(--e-kit-h5-size, 1.3em);
+    line-height: var(--e-kit-line-height, 1.35);
+  }
+
+  :where(.elementor-kit) h6 {
+    color: var(--e-kit-heading-color, inherit);
+    font-family: var(--e-kit-heading-font-family, inherit);
+    font-size: var(--e-kit-h6-size, 1.2em);
+    line-height: var(--e-kit-line-height, 1.4);
+  }
+
+  :where(.elementor-kit) ul {
+    list-style-type: disc;
+    padding-inline-start: 1.5em;
+    margin-block-end: 1.2em;
+  }
+
+  :where(.elementor-kit) ol {
+    list-style-type: decimal;
+    padding-inline-start: 1.5em;
+    margin-block-end: 1.2em;
+  }
+
+  :where(.elementor-kit) li {
+    margin-block-end: 0.35em;
+  }
+}
+
+@layer components {
+  .elementor-page-root {
+    overflow-x: clip;
+    width: 100%;
+  }
+
+  .elementor-section-base {
+    position: relative;
+    width: 100%;
+  }
+
+  .elementor-bg-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .elementor-container-base {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .elementor-column-base {
+    position: relative;
+    min-height: 1px;
+    min-width: 0;
+    display: flex;
+  }
+
+  /* Elementor column wrap uses row flex + wrap so width:auto inline widgets sit side-by-side */
+  .elementor-column-wrap {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+  }
+
+  .elementor-widget-base {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Elementor Flexbox & Grid Containers (.e-con, .e-con-boxed, .e-con-full, .e-con-inner) */
+  .e-con {
+    --display: flex;
+    --container-max-width: var(--e-container-max-width, 1140px);
+    --content-width: min(100%, var(--container-max-width));
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-direction: initial;
+    --flex-wrap: initial;
+    --flex-wrap-mobile: wrap;
+    --justify-content: initial;
+    --align-items: initial;
+    --align-content: initial;
+    --e-con-grid-template-columns: initial;
+    --e-con-grid-template-rows: initial;
+    --grid-auto-flow: initial;
+    --justify-items: initial;
+    --row-gap: var(--widgets-spacing-row, 20px);
+    --column-gap: var(--widgets-spacing-column, 20px);
+    --gap: var(--row-gap) var(--column-gap);
+    --flex-basis: initial;
+    --flex-grow: initial;
+    --flex-shrink: initial;
+    --order: initial;
+    --align-self: initial;
+    --width: 100%;
+    --min-height: initial;
+    --margin-top: 0px;
+    --margin-right: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --padding-top: var(--container-default-padding-top, 10px);
+    --padding-right: var(--container-default-padding-right, 10px);
+    --padding-bottom: var(--container-default-padding-bottom, 10px);
+    --padding-left: var(--container-default-padding-left, 10px);
+    --z-index: initial;
+    --overlay-opacity: 0.5;
+    --background-overlay: none;
+    position: relative;
+    display: var(--display, flex);
+    flex-direction: var(--flex-direction, column);
+    flex-wrap: var(--flex-wrap, nowrap);
+    justify-content: var(--justify-content);
+    align-items: var(--align-items);
+    align-content: var(--align-content);
+    gap: var(--gap);
+    width: var(--width);
+    max-width: min(100%, var(--width));
+    min-height: var(--min-height);
+    min-width: 0;
+    margin-block-start: var(--margin-top);
+    margin-block-end: var(--margin-bottom);
+    margin-inline-start: var(--margin-left);
+    margin-inline-end: var(--margin-right);
+    padding-block-start: var(--padding-top);
+    padding-block-end: var(--padding-bottom);
+    padding-inline-start: var(--padding-left);
+    padding-inline-end: var(--padding-right);
+    flex-basis: var(--flex-basis);
+    flex-grow: var(--flex-grow);
+    flex-shrink: var(--flex-shrink);
+    order: var(--order);
+    align-self: var(--align-self);
+    z-index: var(--z-index);
+  }
+
+  .e-con::before {
+    content: var(--background-overlay);
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: var(--overlay-opacity, 0.5);
+    z-index: 1;
+  }
+
+  :where(.e-con > :not(.elementor-background-slideshow):not(.elementor-shape)) {
+    position: relative;
+    z-index: 2;
+  }
+
+  .e-con.e-con-boxed {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: normal;
+    align-items: normal;
+    align-content: normal;
+    gap: initial;
+  }
+
+  .e-con.e-con-boxed > .e-con-inner {
+    position: relative;
+    z-index: 2;
+    display: var(--display, flex);
+    flex-direction: var(--flex-direction, column);
+    flex-wrap: var(--flex-wrap, nowrap);
+    justify-content: var(--justify-content);
+    align-items: var(--align-items);
+    align-content: var(--align-content);
+    gap: var(--gap);
+    width: 100%;
+    max-width: var(--content-width);
+    margin-inline: auto;
+    flex-grow: 1;
+    min-width: 0;
+  }
+
+  .e-con.e-grid,
+  .e-con.e-con-boxed.e-grid > .e-con-inner {
+    display: grid;
+    grid-template-columns: var(--e-con-grid-template-columns, repeat(3, 1fr));
+    grid-template-rows: var(--e-con-grid-template-rows, auto);
+    grid-auto-flow: var(--grid-auto-flow, row);
+    justify-items: var(--justify-items, stretch);
+    align-items: var(--align-items, stretch);
+  }
+
+  .e-con.e-con-boxed.e-grid {
+    display: flex;
+  }
+
+  .e-con > .elementor-widget-base,
+  .e-con-inner > .elementor-widget-base {
+    width: auto;
+    max-width: 100%;
+    align-self: var(--align-self, initial);
+    flex-grow: var(--flex-grow, 0);
+    flex-shrink: var(--flex-shrink, 1);
+    flex-basis: var(--flex-basis, auto);
+    order: var(--order, initial);
+    margin-block-end: 0;
+  }
+
+  .e-con
+    > .elementor-widget-base:is(
+      [data-widget-type="google_maps"],
+      [data-widget-type="video"],
+      [data-widget-type="gallery"],
+      [data-widget-type="nested-carousel"],
+      [data-widget-type="form"],
+      [data-widget-type="template"],
+      [data-widget-type="blockquote"],
+      [data-widget-type="divider"]
+    ),
+  .e-con-inner
+    > .elementor-widget-base:is(
+      [data-widget-type="google_maps"],
+      [data-widget-type="video"],
+      [data-widget-type="gallery"],
+      [data-widget-type="nested-carousel"],
+      [data-widget-type="form"],
+      [data-widget-type="template"],
+      [data-widget-type="blockquote"],
+      [data-widget-type="divider"]
+    ) {
+    width: 100%;
+  }
+
+  .e-con.e-parent {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  @media (max-width: 1024px) {
+    .e-con {
+      --container-max-width: var(--e-container-max-width-tablet, 1024px);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .e-con {
+      --container-max-width: var(--e-container-max-width-mobile, 767px);
+      --width: 100%;
+      flex-wrap: var(--flex-wrap-mobile, wrap);
+    }
+    .e-con.e-con-boxed > .e-con-inner {
+      flex-wrap: var(--flex-wrap-mobile, wrap);
+    }
+  }
+
+  /* Elementor .e-transform variable hook (e.g. centered circular decorations) */
+  .e-transform > [data-el-part="widget-container"] {
+    transform: translate(var(--e-transform-translateX, 0), var(--e-transform-translateY, 0))
+      rotate(var(--e-transform-rotateZ, 0deg))
+      scale(var(--e-transform-scaleX, 1), var(--e-transform-scaleY, 1));
+  }
+
+  /* Responsive sticky offsets only apply when sticky positioning is active */
+  .elementor-sticky-top-desktop,
+  .elementor-sticky-top-tablet,
+  .elementor-sticky-top-mobile {
+    --e-sticky-top: var(--e-sticky-offset, 0px);
+  }
+
+  .elementor-sticky-bottom-desktop,
+  .elementor-sticky-bottom-tablet,
+  .elementor-sticky-bottom-mobile {
+    --e-sticky-bottom: var(--e-sticky-offset, 0px);
+  }
+
+  @media (min-width: 1025px) {
+    .elementor-sticky-top-desktop {
+      position: sticky;
+      top: var(--e-sticky-top, 0px);
+      z-index: 40;
+    }
+    .elementor-sticky-bottom-desktop {
+      position: fixed;
+      bottom: var(--e-sticky-bottom, 0px);
+      left: 0;
+      right: 0;
+      z-index: 45;
+    }
+  }
+
+  @media (min-width: 768px) and (max-width: 1024px) {
+    .elementor-sticky-top-tablet {
+      position: sticky;
+      top: var(--e-sticky-top, 0px);
+      z-index: 40;
+    }
+    .elementor-sticky-bottom-tablet {
+      position: fixed;
+      bottom: var(--e-sticky-bottom, 0px);
+      left: 0;
+      right: 0;
+      z-index: 45;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .elementor-sticky-top-mobile {
+      position: sticky;
+      top: var(--e-sticky-top, 0px);
+      z-index: 40;
+    }
+    .elementor-sticky-bottom-mobile {
+      position: fixed;
+      bottom: var(--e-sticky-bottom, 0px);
+      left: 0;
+      right: 0;
+      z-index: 45;
+    }
+  }
+
+  .elementor-widget-base.elementor-widget__width-auto {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .e-con > .elementor-widget-base.elementor-widget__width-auto,
+  .e-con-inner > .elementor-widget-base.elementor-widget__width-auto {
+    width: auto;
+    flex-grow: 0;
+  }
+
+  .elementor-widget-base.elementor-widget__width-initial {
+    max-width: 100%;
+  }
+
+  .elementor-widget-base.elementor-absolute {
+    position: absolute;
+    z-index: 1;
+  }
+
+  .elementor-column-wrap
+    > .elementor-widget-base:not(:last-child):not(.elementor-widget__width-auto):not(
+      .elementor-widget__width-initial
+    ):not(.elementor-absolute) {
+    margin-block-end: var(--e-widgets-spacing, 20px);
+  }
+
+  /* Elementor Icon widget default scale & color (overridable in @layer elementor-overrides) */
+  .elementor-icon-wrapper .elementor-icon {
+    font-size: 50px;
+    line-height: 1;
+    color: #000000;
+  }
+
+  /* Elementor Pro Blockquote quotation skin pseudo-element */
+  .elementor-blockquote--skin-quotation::before {
+    content: "\201C";
+    display: block;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 64px;
+    line-height: 0.7;
+    margin-bottom: 0.15em;
+    color: var(--e-global-color-primary, #000000);
+  }
+
+  /* Elementor Shape Divider anti-seam geometry (in @layer components so @layer elementor-overrides wins) */
+  .elementor-shape {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    direction: ltr;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .elementor-shape-top {
+    top: -1px;
+  }
+
+  .elementor-shape-bottom {
+    bottom: -1px;
+  }
+
+  .elementor-shape-bottom[data-negative="false"],
+  .elementor-shape-top[data-negative="true"] {
+    transform: rotate(180deg);
+  }
+
+  .elementor-shape[data-above-content="true"] {
+    z-index: 3;
+  }
+
+  .elementor-shape svg {
+    display: block;
+    width: calc(100% + 1.3px);
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .elementor-shape[data-flip="true"] svg {
+    transform: translateX(-50%) rotateY(180deg);
+  }
+
+  .elementor-shape .elementor-shape-fill {
+    fill: #ffffff;
+    transform-origin: center;
+    transform: rotateY(0deg);
+  }
+
+  /* Elementor alignment utility classes (obeyed by block containers & inline/inline-flex widgets) */
+  .elementor-align-left,
+  .elementor-align-start {
+    text-align: left;
+  }
+  .elementor-align-center {
+    text-align: center;
+  }
+  .elementor-align-right,
+  .elementor-align-end {
+    text-align: right;
+  }
+  .elementor-align-justify {
+    text-align: justify;
+  }
+  .elementor-align-justify .elementor-button {
+    width: 100%;
+  }
+  @media (max-width: 1024px) {
+    .elementor-tablet-align-left,
+    .elementor-tablet-align-start {
+      text-align: left;
+    }
+    .elementor-tablet-align-center {
+      text-align: center;
+    }
+    .elementor-tablet-align-right,
+    .elementor-tablet-align-end {
+      text-align: right;
+    }
+    .elementor-tablet-align-justify {
+      text-align: justify;
+    }
+    .elementor-tablet-align-justify .elementor-button {
+      width: 100%;
+    }
+  }
+  @media (max-width: 767px) {
+    .elementor-mobile-align-left,
+    .elementor-mobile-align-start {
+      text-align: left;
+    }
+    .elementor-mobile-align-center {
+      text-align: center;
+    }
+    .elementor-mobile-align-right,
+    .elementor-mobile-align-end {
+      text-align: right;
+    }
+    .elementor-mobile-align-justify {
+      text-align: justify;
+    }
+    .elementor-mobile-align-justify .elementor-button {
+      width: 100%;
+    }
+  }
+
+  /* Keep Lucide stroke icons crisp even when Elementor scoped CSS sets `svg * { fill: ... }` for FontAwesome glyphs */
+  svg.lucide:not(.fill-current),
+  svg.lucide:not(.fill-current) * {
+    /* biome-ignore lint/complexity/noImportantStyles: stroke-based Lucide SVGs must resist Elementor FontAwesome svg * { fill } rules */
+    fill: none !important;
+  }
+
+  /* Button grow hover animation */
+  .elementor-animation-grow {
+    transition:
+      transform 0.25s ease,
+      background-color 0.25s ease,
+      color 0.25s ease;
+  }
+
+  .elementor-animation-grow:hover {
+    transform: scale(1.05);
+  }
+}

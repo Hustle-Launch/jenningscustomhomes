@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "jenningscustomhomes-com",
+  "main": "./src/server.ts",
+  "compatibility_date": "2026-04-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/videos/*",
+      "/api/*",
+      "/_serverFn/*",
+      "/sitemap.xml",
+      "/sitemap_index.xml",
+      "/page-sitemap.xml",
+      "/post-sitemap.xml",
+      "/wp-sitemap.xml",
+      "/wp-sitemap-posts-page-1.xml",
+      "/wp-sitemap-users-1.xml",
+      "/robots.txt"
+    ]
+  },
+  "observability": {
+    "enabled": true
+  }
+}

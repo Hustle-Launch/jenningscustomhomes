@@ -1,0 +1,318 @@
+@import "tailwindcss";
+@import "@hustle-launch/elementor-react/styles.css";
+@source "../../packages/elementor-react/src";
+
+@layer properties, theme, base, components, utilities, elementor-overrides;
+
+@layer theme {
+  :root {
+    /* Elementor Kit Global Token fallbacks for Jennings Custom Homes (overridden by runtime Kit @layer theme <style>) */
+    --e-global-color-primary: #00539b;
+    --e-global-color-secondary: #54595f;
+    --e-global-color-text: #383838;
+    --e-global-color-accent: #d27e27;
+    --e-global-color-2b882d4: #003666;
+    --e-global-color-907e796: #693f12;
+    --e-global-color-044ef24: #ffffff;
+    --e-global-color-9c54de4: #fafafa;
+    --e-global-color-2c38702: #f8f8f8;
+    --e-global-color-de4596d: #cacaca;
+    --e-global-color-3dd6579: #9d9d9d;
+    --e-global-color-1d5c73f: #787878;
+    --e-global-color-7577de6: #000000;
+  }
+}
+
+:root {
+  /* shadcn/ui semantic surface tokens mapped to Jennings brand palette */
+  --background: #fafafa;
+  --foreground: #383838;
+  --card: #ffffff;
+  --card-foreground: #383838;
+  --popover: #ffffff;
+  --popover-foreground: #383838;
+  --primary: #00539b;
+  --primary-foreground: #ffffff;
+  --secondary: #f8f8f8;
+  --secondary-foreground: #383838;
+  --muted: #f8f8f8;
+  --muted-foreground: #54595f;
+  --accent: #d27e27;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: #cacaca;
+  --input: #54595f;
+  --ring: #00539b;
+  --radius: 0px;
+}
+
+@theme inline {
+  --font-sans:
+    "Helvetica Neue", Helvetica, Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  --font-serif: Georgia, "Times New Roman", Times, serif;
+
+  /* Namespaced Elementor color utilities */
+  --color-e-primary: var(--e-global-color-primary);
+  --color-e-secondary: var(--e-global-color-secondary);
+  --color-e-text: var(--e-global-color-text);
+  --color-e-accent: var(--e-global-color-accent);
+  --color-e-surface: var(--e-global-color-9c54de4);
+  --color-e-border: var(--e-global-color-de4596d);
+
+  /* shadcn/ui semantic bridges */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-button: 0px;
+}
+
+@layer base {
+  html {
+    font-size: 21px;
+    line-height: 1.382em;
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--e-global-color-9c54de4, #fafafa);
+    color: var(--e-global-color-text, #383838);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--border);
+  }
+}
+
+/* Jennings child theme (jch/style.css) parity rules mapped cleanly into @layer elementor-overrides */
+@layer elementor-overrides {
+  .elementor-kit .small-headings,
+  .elementor-kit .small-headings * {
+    font-size: 16px;
+    line-height: 1;
+  }
+
+  .elementor-kit [data-widget-type="text-editor"] h1:not(:first-child),
+  .elementor-kit [data-widget-type="text-editor"] h2:not(:first-child),
+  .elementor-kit [data-widget-type="text-editor"] h3:not(:first-child),
+  .elementor-kit [data-widget-type="text-editor"] h4:not(:first-child),
+  .elementor-kit [data-widget-type="text-editor"] h5:not(:first-child),
+  .elementor-kit [data-widget-type="text-editor"] h6:not(:first-child),
+  .elementor-kit [data-widget-type="text-editor"] p:not(:first-child) {
+    margin: 1em 0 0;
+    padding: 0;
+    line-height: 1.382em;
+  }
+
+  /* Standard WordPress pages (/blog/, /privacy-policy/) match Hello Elementor compact prose spacing */
+  .elementor-kit .wp-standard-page [data-widget-type="text-editor"] h2:not(:first-child),
+  .elementor-kit .wp-standard-page [data-widget-type="text-editor"] h3:not(:first-child) {
+    margin: 0.75rem 0 0.35rem;
+  }
+
+  .elementor-kit .wp-standard-page [data-widget-type="text-editor"] p,
+  .elementor-kit .wp-standard-page [data-widget-type="text-editor"] p:not(:first-child) {
+    margin: 0 0 0.75rem;
+  }
+
+  .elementor-kit #jch-top-bar {
+    max-width: 100dvw;
+  }
+
+  /* Match Live WP desktop header vertical breathing room (~148px total height) */
+  @media (min-width: 1025px) {
+    .elementor-kit [data-el-id="881ac49"] {
+      --padding-top: 0.85em;
+      --padding-bottom: 0.85em;
+    }
+
+    .elementor-kit [data-el-id="057f3cb"] {
+      --row-gap: 8px;
+      --gap: 8px 0px;
+    }
+  }
+
+  /* Keep Chamber of Commerce city headings cleanly separated above the SVG logo on mobile & desktop */
+  .elementor-kit [data-el-id="bb0ed87"],
+  .elementor-kit [data-el-id="9941e2f"],
+  .elementor-kit [data-el-id="a52658c"] {
+    margin-bottom: 0.25em;
+  }
+
+  .elementor-kit [data-el-id="bb0ed87"] .elementor-heading-title,
+  .elementor-kit [data-el-id="9941e2f"] .elementor-heading-title,
+  .elementor-kit [data-el-id="a52658c"] .elementor-heading-title {
+    line-height: 1.25;
+  }
+
+  .elementor-kit [data-el-id="f4a8e2c"] a {
+    text-decoration: none;
+  }
+
+  /* Match Jennings child theme bold buttons (jch/style.css: font-weight: 700, 1em = 21px -> WCAG AA large text 3.1:1 >= 3.0:1) */
+  .elementor-kit .elementor-button {
+    font-weight: 700;
+    font-size: 1em;
+    line-height: 1.382em;
+  }
+
+  .elementor-kit [data-el-id="378cabb"] {
+    --container-widget-flex-grow: 0;
+    --column-gap: 14px;
+    --row-gap: 6px;
+  }
+
+  .elementor-kit [data-el-id="378cabb"] .elementor-button {
+    font-size: 14px;
+    line-height: 1.25;
+    padding: 4px 6px;
+  }
+
+  .elementor-kit [data-el-id="bd80800"] .elementor-nav-menu--main .elementor-item {
+    border-bottom: none;
+    padding: 4px 10px;
+    font-size: 1em;
+  }
+
+  /* WCAG AA contrast (>= 4.5:1 on light surfaces) for active/hover/focus nav links & gallery filter tabs */
+  .elementor-kit [data-el-id="bd80800"] .elementor-nav-menu--main .elementor-item:hover,
+  .elementor-kit [data-el-id="bd80800"] .elementor-nav-menu--main .elementor-item:focus,
+  .elementor-kit [data-el-id="bd80800"] .elementor-nav-menu--main .elementor-item:focus-visible {
+    color: #9a5812;
+  }
+
+  .elementor-kit
+    [data-el-id="bd80800"]
+    .elementor-nav-menu--main
+    .elementor-item.elementor-item-active {
+    color: #59616b;
+  }
+
+  .elementor-kit
+    [data-el-id="b490ad0"].elementor-sticky:not(.elementor-sticky--active)
+    .elementor-nav-menu--main
+    .elementor-item,
+  .elementor-kit
+    [data-el-id="b490ad0"].elementor-sticky:not(.elementor-sticky--active)
+    .elementor-nav-menu--main
+    .elementor-item:hover,
+  .elementor-kit
+    [data-el-id="b490ad0"].elementor-sticky:not(.elementor-sticky--active)
+    .elementor-nav-menu--main
+    .elementor-item:focus,
+  .elementor-kit
+    [data-el-id="b490ad0"].elementor-sticky:not(.elementor-sticky--active)
+    .elementor-nav-menu--main
+    .elementor-item:focus-visible,
+  .elementor-kit
+    [data-el-id="b490ad0"].elementor-sticky:not(.elementor-sticky--active)
+    .elementor-nav-menu--main
+    .elementor-item.elementor-item-active {
+    color: #ffffff;
+  }
+
+  .elementor-kit .elementor-gallery__titles-container .elementor-gallery-title {
+    font-size: 0.95em;
+  }
+
+  .elementor-kit
+    .elementor-gallery__titles-container
+    .elementor-gallery-title.elementor-item-active {
+    color: #59616b;
+  }
+
+  .elementor-kit .elementor-gallery__titles-container .elementor-gallery-title:hover,
+  .elementor-kit .elementor-gallery__titles-container .elementor-gallery-title:focus,
+  .elementor-kit .elementor-gallery__titles-container .elementor-gallery-title:focus-visible {
+    color: #9a5812;
+  }
+
+  .elementor-kit [data-el-id="d5ed4a7"] [data-el-part="widget-container"] {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+  }
+
+  /* Match Jennings child theme screen-reader-only labels on footer contact form */
+  .elementor-kit [data-el-id="c72f79e"] label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  .elementor-kit [data-el-id="c72f79e"] .elementor-field {
+    border-radius: 0;
+    border-color: var(--e-global-color-secondary, #54595f);
+    padding: 0.5em 1em;
+    font-size: 1em;
+    color: var(--e-global-color-text, #383838);
+    background-color: var(--e-global-color-044ef24, #ffffff);
+  }
+
+  @media (max-width: 1024px) {
+    .elementor-kit #mobile-bar {
+      width: 100%;
+      max-width: 100dvw;
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5em 1em;
+    }
+
+    .elementor-kit #mobile-bar > div {
+      width: fit-content;
+      flex-grow: 0;
+    }
+
+    .elementor-kit #mobile-bar [data-widget-type="button"] .elementor-button {
+      font-size: 42px;
+      line-height: 1;
+      fill: var(--e-global-color-primary, #00539b);
+      color: var(--e-global-color-primary, #00539b);
+      background-color: transparent;
+      padding: 0;
+    }
+
+    .elementor-kit #mobile-bar [data-widget-type="button"] .elementor-button:hover,
+    .elementor-kit #mobile-bar [data-widget-type="button"] .elementor-button:focus {
+      color: var(--e-global-color-2b882d4, #003666);
+      background-color: transparent;
+    }
+  }
+}

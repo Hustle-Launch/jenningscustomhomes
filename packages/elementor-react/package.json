@@ -1,0 +1,22 @@
+{
+  "name": "@hustle-launch/elementor-react",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./extract": "./src/extract/index.ts",
+    "./coverage": "./src/coverage.ts",
+    "./styles.css": "./src/styling/elementor-base.css"
+  },
+  "dependencies": {
+    "css-tree": "^3.1.0",
+    "htmlparser2": "^10.0.0",
+    "lucide-react": "^0.577.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^4.0.0"
+  }
+}

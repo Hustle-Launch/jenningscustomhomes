@@ -1,0 +1,644 @@
+{
+  "documentId": "wp-page:2",
+  "postId": 2,
+  "slug": "home",
+  "title": "Jennings Custom Homes – Custom Luxury Home Builder Highlands, NC",
+  "docType": "wp-page",
+  "kitId": 4,
+  "sourceMode": "live-dom",
+  "pageSettings": {
+    "template": "elementor_canvas"
+  },
+  "seo": {
+    "title": "Jennings Custom Homes – Custom Luxury Home Builder Highlands, NC",
+    "description": "",
+    "canonical": "https://www.jenningscustomhomes.com/",
+    "robots": "max-image-preview:large",
+    "sourcePlugin": "live-dom"
+  },
+  "elements": [
+    {
+      "id": "f9354f9",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "full"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-f9354f9",
+        "e-con-full",
+        "e-flex",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"f9354f9\"]",
+          "declarations": "--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+        }
+      ],
+      "elements": [
+        {
+          "id": "1930e38",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "background_background": "slideshow",
+            "background_slideshow_gallery": [
+              {
+                "id": 57,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Fire.webp"
+              },
+              {
+                "id": 54,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Bridge.webp"
+              },
+              {
+                "id": 56,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Favorite.webp"
+              },
+              {
+                "id": 60,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Porches.webp"
+              },
+              {
+                "id": 62,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Snow.webp"
+              },
+              {
+                "id": 61,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Shake.webp"
+              },
+              {
+                "id": 55,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Den.webp"
+              },
+              {
+                "id": 58,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Kitchen.webp"
+              },
+              {
+                "id": 59,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Living.webp"
+              }
+            ],
+            "container_type": "flex",
+            "content_width": "full",
+            "promote_hero_image": true,
+            "background_slideshow_slide_duration": 7000,
+            "background_slideshow_transition_duration": 1000,
+            "background_slideshow_lazyload": "yes",
+            "background_slideshow_ken_burns": "yes",
+            "background_slideshow_loop": "yes",
+            "background_slideshow_slide_transition": "fade",
+            "background_slideshow_ken_burns_zoom_direction": "in"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-1930e38",
+            "e-con-full",
+            "e-flex",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"1930e38\"]",
+              "declarations": "--display:flex;--min-height:100dvh;--justify-content:flex-end;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--overlay-opacity:0.7;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            },
+            {
+              "selector": "[data-el-id=\"1930e38\"]::before, [data-el-id=\"1930e38\"] > .elementor-background-video-container::before, [data-el-id=\"1930e38\"] > [data-el-part=\"container\"] > .elementor-background-video-container::before, [data-el-id=\"1930e38\"] > .elementor-background-slideshow::before, [data-el-id=\"1930e38\"] > [data-el-part=\"container\"] > .elementor-background-slideshow::before",
+              "declarations": "background-color:transparent;--background-overlay:'';background-image:linear-gradient(0deg,#002341 0%,#00000000 33%)"
+            },
+            {
+              "selector": "[data-el-id=\"1930e38\"] .elementor-background-slideshow__slide__image",
+              "declarations": "background-size:cover;background-position:center center"
+            },
+            {
+              "selector": "[data-el-id=\"1930e38\"]",
+              "declarations": "--justify-content:flex-start",
+              "media": "(max-width:1024px)"
+            },
+            {
+              "selector": "[data-el-id=\"1930e38\"]",
+              "declarations": "background-color:black"
+            }
+          ],
+          "elements": [
+            {
+              "id": "b490ad0",
+              "elType": "widget",
+              "widgetType": "template",
+              "skin": "default",
+              "settings": {
+                "sticky": "top",
+                "_animation": "fadeInUp",
+                "sticky_on": [
+                  "desktop"
+                ],
+                "sticky_offset": 0,
+                "sticky_effects_offset": 0,
+                "template_id": 17,
+                "template_type": "header"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-b490ad0",
+                "front-page-header",
+                "elementor-invisible",
+                "elementor-widget",
+                "elementor-widget-template"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"b490ad0\"] > [data-el-part=\"widget-container\"]",
+                  "declarations": "margin:0px 0px 0px 0px;padding:0px 0px 0px 0px"
+                },
+                {
+                  "selector": "[data-el-id=\"b490ad0\"]",
+                  "declarations": "z-index:9090"
+                },
+                {
+                  "selector": "[data-el-id=\"b490ad0\"].elementor-sticky:not(.elementor-sticky--active) *",
+                  "declarations": "color:white;background:transparent!important;border:none 0px transparent!important;fill:white;filter:brightness(100)"
+                }
+              ],
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "4d6c90a",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "html_tag": "main",
+            "_element_id": "main-content"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-4d6c90a",
+            "e-con-full",
+            "e-flex",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"4d6c90a\"]",
+              "declarations": "--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "24b5449",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "boxed"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-24b5449",
+                "e-flex",
+                "e-con-boxed",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"24b5449\"]",
+                  "declarations": "--display:flex;--flex-direction:column;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:stretch;--padding-top:84px;--padding-bottom:84px;--padding-left:21px;--padding-right:21px"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "f9df21b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "skin": "default",
+                  "settings": {
+                    "header_size": "h2",
+                    "title": "Expert Custom Home Builders in WNC"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-f9df21b",
+                    "elementor-widget",
+                    "elementor-widget-heading"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"f9df21b\"]",
+                      "declarations": "text-align:center"
+                    }
+                  ],
+                  "elements": []
+                },
+                {
+                  "id": "497773c",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "boxed"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-497773c",
+                    "e-flex",
+                    "e-con-boxed",
+                    "e-con",
+                    "e-child"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"497773c\"]",
+                      "declarations": "--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                    }
+                  ],
+                  "elements": [
+                    {
+                      "id": "12d5d5b",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "boxed"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-12d5d5b",
+                        "e-flex",
+                        "e-con-boxed",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"12d5d5b\"]",
+                          "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "11a9529",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "skin": "default",
+                          "settings": {
+                            "editor": "<p>Sam Jennings and all of us at Jennings Custom Homes have a breadth of knowledge when it comes to all things construction. Custom residential construction in the mountains presents unique challenges. The way in which the challenges are handled and communicated to the client are the differentiating factors between trusted custom home builders and inexperienced builders.</p>\n<p>Our clients are drawn to us because integrity, transparency and creativity are of the utmost importance to us. We form close relationships with our clients and we encourage them to be as involved as possible during the building process. We believe where you live is just as important as how you live.</p>\n<p>Jennings Custom Homes can build any size and style of custom home. The one thing all of our homes have in common is quality. We firmly believe that quality is a long-term investment and gives you value for years to come. No matter the square footage, whether it’s on a large rural lot or in a gated community, our homes are built with quality materials.</p>"
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-11a9529",
+                            "elementor-widget",
+                            "elementor-widget-text-editor"
+                          ],
+                          "scopedCss": [],
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "5ed954b",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "boxed"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-5ed954b",
+                        "e-flex",
+                        "e-con-boxed",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"5ed954b\"]",
+                          "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "54b8203",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "skin": "default",
+                          "settings": {
+                            "editor": "<p>Many home builders will claim to be custom home builders but only give you a small list of options of make-to-house plans they’ve previously built. A Jennings Custom Homes will be designed by you and your architect you choose with our input and is completely customizable to your wants and desires.</p><p>Being born and raised in Cashiers, and in business since 2001, we have developed relationships with the most experienced subcontractors and suppliers which makes choosing selections a team effort.</p><p>Some people find this stage of the home building process a little daunting. Our expertise will help you get exactly what you want in your new home without feeling overwhelmed by all of the choices. Our local showroom gives our customers the option to choose many finishes without having to travel to multiple stores throughout the process.</p>"
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-54b8203",
+                            "elementor-widget",
+                            "elementor-widget-text-editor"
+                          ],
+                          "scopedCss": [],
+                          "elements": []
+                        },
+                        {
+                          "id": "234c468",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "skin": "default",
+                          "settings": {
+                            "text": "Get Started",
+                            "link": {
+                              "url": "#footer-contact",
+                              "is_external": false
+                            },
+                            "button_css_id": "why-cta",
+                            "size": "sm"
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-234c468",
+                            "elementor-align-left",
+                            "elementor-widget",
+                            "elementor-widget-button"
+                          ],
+                          "scopedCss": [],
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "afc54dc",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "background_background": "classic",
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-afc54dc",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"afc54dc\"]",
+                  "declarations": "--display:flex;--padding-top:84px;--padding-bottom:84px;--padding-left:21px;--padding-right:21px"
+                },
+                {
+                  "selector": "[data-el-id=\"afc54dc\"]",
+                  "declarations": "background-color:var(--e-global-color-044ef24)"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "28b0d7f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "skin": "default",
+                  "settings": {
+                    "header_size": "h2",
+                    "title": "Featured Projects"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-28b0d7f",
+                    "elementor-widget",
+                    "elementor-widget-heading"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"28b0d7f\"]",
+                      "declarations": "text-align:center"
+                    },
+                    {
+                      "selector": "[data-el-id=\"28b0d7f\"] .elementor-heading-title",
+                      "declarations": "font-family:\"Georgia\",sans-serif;font-weight:400"
+                    }
+                  ],
+                  "elements": []
+                },
+                {
+                  "id": "a8c4840",
+                  "elType": "widget",
+                  "widgetType": "gallery",
+                  "skin": "default",
+                  "settings": {
+                    "gallery_layout": "masonry",
+                    "columns": 3,
+                    "columns_tablet": 3,
+                    "columns_mobile": 3,
+                    "gap": {
+                      "unit": "px",
+                      "size": 2,
+                      "sizes": []
+                    },
+                    "gap_tablet": {
+                      "unit": "px",
+                      "size": 2,
+                      "sizes": []
+                    },
+                    "gap_mobile": {
+                      "unit": "px",
+                      "size": 2,
+                      "sizes": []
+                    },
+                    "image_hover_animation": "grow",
+                    "link_to": "file",
+                    "content_hover_animation": "fade-in",
+                    "gallery": [
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-7.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-22.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-4.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 4"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Shake.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Shake"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-24.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 24"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-1.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Glenville Lake Custom Mountain Home 1"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Kitchen.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Kitchen"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-19.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 19"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-41.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 41"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Living.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Living"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-263.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Pilot Knob Lot 263"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-3.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-27.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 27"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage13.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage13"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-5.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Glenville Lake Custom Mountain Home 5"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Snow.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Snow"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2610.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Pilot Knob Lot 2610"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Favorite.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Favorite"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage12.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage12"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Bridge.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Bridge"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Den.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Den"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage1.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage1"
+                      },
+                      {
+                        "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2627.webp",
+                        "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Pilot Knob Lot 2627"
+                      }
+                    ]
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-a8c4840",
+                    "elementor-widget",
+                    "elementor-widget-gallery"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"a8c4840\"]",
+                      "declarations": "--image-border-width:0px;--image-transition-duration:800ms;--content-text-align:center;--content-justify-content:center;--content-padding:20px;--content-transition-duration:800ms;--content-transition-delay:800ms"
+                    }
+                  ],
+                  "elements": []
+                },
+                {
+                  "id": "f797ab6",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "skin": "default",
+                  "settings": {
+                    "text": "More Projects",
+                    "link": {
+                      "url": "/builder-projects/",
+                      "is_external": false
+                    },
+                    "size": "sm"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-f797ab6",
+                    "elementor-align-center",
+                    "elementor-widget",
+                    "elementor-widget-button"
+                  ],
+                  "scopedCss": [],
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "654ea98",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-654ea98",
+            "e-con-full",
+            "e-flex",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"654ea98\"]",
+              "declarations": "--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "af6f852",
+              "elType": "widget",
+              "widgetType": "template",
+              "skin": "default",
+              "settings": {
+                "template_id": 33,
+                "template_type": "footer"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-af6f852",
+                "elementor-widget",
+                "elementor-widget-template"
+              ],
+              "scopedCss": [],
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scopedCss": []
+}

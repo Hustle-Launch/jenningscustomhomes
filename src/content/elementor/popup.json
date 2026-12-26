@@ -1,0 +1,296 @@
+{
+  "documentId": "popup:369",
+  "postId": 369,
+  "slug": "popup-369",
+  "title": "popup-369",
+  "docType": "popup",
+  "kitId": 4,
+  "sourceMode": "live-dom",
+  "pageSettings": {
+    "template": "default"
+  },
+  "seo": {
+    "title": "popup-369",
+    "description": "",
+    "sourcePlugin": "live-dom"
+  },
+  "elements": [
+    {
+      "id": "cc82a11",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-cc82a11",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"cc82a11\"]",
+          "declarations": "--display:flex;--gap:1em 1em;--row-gap:1em;--column-gap:1em"
+        }
+      ],
+      "elements": [
+        {
+          "id": "f4b4c1d",
+          "elType": "widget",
+          "widgetType": "image",
+          "skin": "default",
+          "settings": {
+            "image": {
+              "url": "/images/JCH-Logo.svg",
+              "alt": "",
+              "width": 2312,
+              "height": 1048
+            },
+            "link": {
+              "url": "/",
+              "is_external": false
+            }
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-f4b4c1d",
+            "elementor-widget",
+            "elementor-widget-image"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"f4b4c1d\"] > [data-el-part=\"widget-container\"]",
+              "declarations": "padding:1em 1em 1em 1em"
+            },
+            {
+              "selector": "[data-el-id=\"f4b4c1d\"]",
+              "declarations": "text-align:center"
+            },
+            {
+              "selector": "[data-el-id=\"f4b4c1d\"] img",
+              "declarations": "width:33.333%"
+            }
+          ],
+          "elements": []
+        },
+        {
+          "id": "d7549a6",
+          "elType": "widget",
+          "widgetType": "button",
+          "skin": "default",
+          "settings": {
+            "text": "83 Village Walk Wy, Cashiers, NC 28717",
+            "link": {
+              "url": "https://maps.app.goo.gl/uPM4g3ZipUtj8Aqj9",
+              "is_external": false
+            },
+            "selected_icon": {
+              "value": "e-font-icon-svg e-fas-map-marker-alt"
+            },
+            "size": "sm"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-d7549a6",
+            "elementor-align-center",
+            "elementor-widget",
+            "elementor-widget-button"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"d7549a6\"] .elementor-button",
+              "declarations": "background-color:#FFFFFF;font-size:1em;font-weight:400;text-transform:none;font-style:normal;text-decoration:none;fill:var(--e-global-color-primary);color:var(--e-global-color-primary);border-style:solid;border-width:1px 1px 1px 1px;border-color:#FFFFFF;border-radius:0px 0px 0px 0px;padding:1em 1em 1em 1em"
+            },
+            {
+              "selector": "[data-el-id=\"d7549a6\"] > [data-el-part=\"widget-container\"]",
+              "declarations": "margin:0px 0px 0px 0px;padding:0px 0px 0px 0px"
+            },
+            {
+              "selector": "[data-el-id=\"d7549a6\"] .elementor-button-content-wrapper",
+              "declarations": "flex-direction:row"
+            }
+          ],
+          "elements": []
+        },
+        {
+          "id": "1ec49af",
+          "elType": "widget",
+          "widgetType": "button",
+          "skin": "default",
+          "settings": {
+            "text": "828-743-2307",
+            "link": {
+              "url": "tel:+18287432307",
+              "is_external": false
+            },
+            "selected_icon": {
+              "value": "e-font-icon-svg e-fas-phone-alt"
+            },
+            "size": "sm"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-1ec49af",
+            "elementor-align-center",
+            "elementor-widget",
+            "elementor-widget-button"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"1ec49af\"] .elementor-button",
+              "declarations": "background-color:#FFFFFF;font-size:1em;font-weight:400;text-transform:none;font-style:normal;text-decoration:none;fill:var(--e-global-color-primary);color:var(--e-global-color-primary);border-style:solid;border-width:1px 1px 1px 1px;border-color:#FFFFFF;border-radius:0px 0px 0px 0px;padding:1em 1em 1em 1em"
+            },
+            {
+              "selector": "[data-el-id=\"1ec49af\"] > [data-el-part=\"widget-container\"]",
+              "declarations": "margin:0px 0px 0px 0px;padding:0px 0px 0px 0px"
+            },
+            {
+              "selector": "[data-el-id=\"1ec49af\"] .elementor-button-content-wrapper",
+              "declarations": "flex-direction:row"
+            }
+          ],
+          "elements": []
+        },
+        {
+          "id": "35e34d4",
+          "elType": "widget",
+          "widgetType": "button",
+          "skin": "default",
+          "settings": {
+            "text": "sam@jenningscustomhomes.com",
+            "link": {
+              "url": "mailto:sam@jenningscustomhomes.com",
+              "is_external": false
+            },
+            "selected_icon": {
+              "value": "e-font-icon-svg e-fas-paper-plane"
+            },
+            "size": "sm"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-35e34d4",
+            "elementor-align-center",
+            "elementor-widget",
+            "elementor-widget-button"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"35e34d4\"] .elementor-button",
+              "declarations": "background-color:#FFFFFF;font-size:1em;font-weight:400;text-transform:none;font-style:normal;text-decoration:none;fill:var(--e-global-color-primary);color:var(--e-global-color-primary);border-style:solid;border-width:1px 1px 1px 1px;border-color:#FFFFFF;border-radius:0px 0px 0px 0px;padding:1em 1em 1em 1em"
+            },
+            {
+              "selector": "[data-el-id=\"35e34d4\"] > [data-el-part=\"widget-container\"]",
+              "declarations": "margin:0px 0px 0px 0px;padding:0px 0px 0px 0px"
+            },
+            {
+              "selector": "[data-el-id=\"35e34d4\"] .elementor-button-content-wrapper",
+              "declarations": "flex-direction:row"
+            }
+          ],
+          "elements": []
+        },
+        {
+          "id": "baa46d9",
+          "elType": "widget",
+          "widgetType": "nav-menu",
+          "skin": "default",
+          "settings": {
+            "layout": "vertical",
+            "submenu_icon": {
+              "value": "<svg class=\"e-font-icon-svg e-fas-caret-down\" viewBox=\"0 0 320 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M31.3 192h257.3c17.8 0 26.7 21.5 14.1 34.1L174.1 354.8c-7.8 7.8-20.5 7.8-28.3 0L17.2 226.1C4.6 213.5 13.5 192 31.3 192z\"></path></svg>",
+              "library": "fa-solid"
+            },
+            "items": [
+              {
+                "label": "Home",
+                "url": "/"
+              },
+              {
+                "label": "About",
+                "url": "/about/"
+              },
+              {
+                "label": "Process",
+                "url": "/home-building-process/"
+              },
+              {
+                "label": "Projects",
+                "url": "/builder-projects/"
+              },
+              {
+                "label": "Contact",
+                "url": "/contact/"
+              }
+            ]
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-baa46d9",
+            "elementor-nav-menu__align-center",
+            "elementor-nav-menu--dropdown-none",
+            "elementor-widget",
+            "elementor-widget-nav-menu"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"baa46d9\"] .elementor-nav-menu .elementor-item",
+              "declarations": "font-size:2em"
+            },
+            {
+              "selector": "[data-el-id=\"baa46d9\"] .elementor-nav-menu--main .elementor-item",
+              "declarations": "color:var(--e-global-color-primary);fill:var(--e-global-color-primary);padding-left:1em;padding-right:1em;padding-top:1em;padding-bottom:1em"
+            },
+            {
+              "selector": "[data-el-id=\"baa46d9\"] .elementor-nav-menu--main .elementor-item:hover, [data-el-id=\"baa46d9\"] .elementor-nav-menu--main .elementor-item.elementor-item-active, [data-el-id=\"baa46d9\"] .elementor-nav-menu--main .elementor-item.highlighted, [data-el-id=\"baa46d9\"] .elementor-nav-menu--main .elementor-item:focus",
+              "declarations": "color:var(--e-global-color-accent);fill:var(--e-global-color-accent)"
+            },
+            {
+              "selector": "[data-el-id=\"baa46d9\"] .elementor-nav-menu--main .elementor-item.elementor-item-active",
+              "declarations": "color:#878F99"
+            }
+          ],
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "scopedCss": [
+    {
+      "selector": "#elementor-popup-modal-369 .dialog-widget-content",
+      "declarations": "animation-duration:0.3s"
+    },
+    {
+      "selector": "#elementor-popup-modal-369 .dialog-message",
+      "declarations": "width:100dvw;height:100vh;align-items:flex-start;padding:1em 2em 1em 2em"
+    },
+    {
+      "selector": "#elementor-popup-modal-369",
+      "declarations": "justify-content:flex-end;align-items:flex-start"
+    },
+    {
+      "selector": "#elementor-popup-modal-369 .dialog-close-button",
+      "declarations": "display:flex;top:2em;background-color:#FFFFFF00;font-size:2em"
+    },
+    {
+      "selector": "body:not(.rtl) #elementor-popup-modal-369 .dialog-close-button",
+      "declarations": "right:2em"
+    },
+    {
+      "selector": "body.rtl #elementor-popup-modal-369 .dialog-close-button",
+      "declarations": "left:2em"
+    },
+    {
+      "selector": "#elementor-popup-modal-369 .dialog-close-button i",
+      "declarations": "color:var(--e-global-color-primary)"
+    },
+    {
+      "selector": "#elementor-popup-modal-369 .dialog-close-button svg",
+      "declarations": "fill:var(--e-global-color-primary)"
+    }
+  ]
+}

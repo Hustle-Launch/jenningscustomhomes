@@ -1,0 +1,898 @@
+{
+  "documentId": "wp-page:291",
+  "postId": 291,
+  "slug": "builder-projects",
+  "title": "Projects – Jennings Custom Homes",
+  "docType": "wp-page",
+  "kitId": 4,
+  "sourceMode": "live-dom",
+  "pageSettings": {
+    "template": "default"
+  },
+  "seo": {
+    "title": "Projects – Jennings Custom Homes",
+    "description": "",
+    "canonical": "https://www.jenningscustomhomes.com/builder-projects/",
+    "robots": "max-image-preview:large",
+    "sourcePlugin": "live-dom"
+  },
+  "elements": [
+    {
+      "id": "c0746b7",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-c0746b7",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"c0746b7\"]",
+          "declarations": "--display:flex"
+        }
+      ],
+      "elements": [
+        {
+          "id": "5fa217f",
+          "elType": "widget",
+          "widgetType": "gallery",
+          "skin": "default",
+          "settings": {
+            "gallery_layout": "masonry",
+            "columns": 3,
+            "columns_tablet": 3,
+            "columns_mobile": 3,
+            "gap": {
+              "unit": "px",
+              "size": 2,
+              "sizes": []
+            },
+            "gap_tablet": {
+              "unit": "px",
+              "size": 2,
+              "sizes": []
+            },
+            "gap_mobile": {
+              "unit": "px",
+              "size": 2,
+              "sizes": []
+            },
+            "image_hover_animation": "grow",
+            "link_to": "file",
+            "content_hover_animation": "fade-in",
+            "gallery_type": "multiple",
+            "gallery_categories": [
+              {
+                "id": "0",
+                "title": "Lake Glenville Mountain Home"
+              },
+              {
+                "id": "1",
+                "title": "Lonesome Valley Tuttle Mink"
+              },
+              {
+                "id": "2",
+                "title": "Glenville Lake Custom Mountain Home"
+              },
+              {
+                "id": "3",
+                "title": "Acebal Carriage House with Garage"
+              },
+              {
+                "id": "4",
+                "title": "Outdoor Kitchen and Rock Patio"
+              },
+              {
+                "id": "7",
+                "title": "Farmhouse Trail Lonesome Valley"
+              }
+            ],
+            "show_all_galleries": false,
+            "gallery": [
+              {
+                "url": "/images/opt/Jennings.Lonesome.Valley-23.webp",
+                "alt": "Jennings.Lonesome.Valley (23)",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-26.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 26",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/image10.webp",
+                "alt": "image10",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-30.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 30",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-40.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 40",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Lonesome.Valley-28.webp",
+                "alt": "Jennings.Lonesome.Valley (28)",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage4.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage4",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage2.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage2",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage9.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage9",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-14.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/image6.webp",
+                "alt": "image6",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-13.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-5.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 5",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-34.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 34",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-6.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 6",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-18.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Lonesome.Valley-22.webp",
+                "alt": "Jennings.Lonesome.Valley (22)",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-6.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-12.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 12",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-10.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-25.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 25",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage11.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage11",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage12.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage12",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-17.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/image4.webp",
+                "alt": "image4",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-17.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 17",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage10.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage10",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-10.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 10",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/image15.webp",
+                "alt": "image15",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage3.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage3",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage1.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage1",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/image7.webp",
+                "alt": "image7",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-5.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-8.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 8",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-2.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage5.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage5",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/image11.webp",
+                "alt": "image11",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-5.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Glenville Lake Custom Mountain Home 5",
+                "tags": [
+                  "2"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-35.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 35",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-39.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 39",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-19.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 19",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Lonesome.Valley-27.webp",
+                "alt": "Jennings.Lonesome.Valley (27)",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-1.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-20.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-2.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-14.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 14",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-4.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-36.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 36",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage13.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage13",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-7.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-9.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 9",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-2.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Glenville Lake Custom Mountain Home 2",
+                "tags": [
+                  "2"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-1.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-29.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 29",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-1.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-15.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-11.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/image9.webp",
+                "alt": "image9",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-8.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-31.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 31",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-19.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/image0-3.webp",
+                "alt": "image0 (3)",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-28.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 28",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-4.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Glenville Lake Custom Mountain Home 4",
+                "tags": [
+                  "2"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-15.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 15",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-2.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 2",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-3.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/image13.webp",
+                "alt": "image13",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-8.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Lonesome.Valley-26.webp",
+                "alt": "Jennings.Lonesome.Valley (26)",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage7.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage7",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage6.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage6",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-3.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Glenville Lake Custom Mountain Home 3",
+                "tags": [
+                  "2"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-23.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 23",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-11.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/image12.webp",
+                "alt": "image12",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-6.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-24.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 24",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Lonesome.Valley-24.webp",
+                "alt": "Jennings.Lonesome.Valley (24)",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-3.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 3",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-38.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 38",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-16.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-41.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 41",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-37.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 37",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-22.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-22.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 22",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/image8.webp",
+                "alt": "image8",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-4.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 4",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-27.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 27",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-9.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-11.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 11",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-7.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 7",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-21.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 21",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/image14.webp",
+                "alt": "image14",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-20.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 20",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-18.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 18",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-3.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-33.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 33",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-9.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/image3.webp",
+                "alt": "image3",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Jennings.Drone_.Lonesome.Valley-10.webp",
+                "alt": "default",
+                "tags": [
+                  "7"
+                ]
+              },
+              {
+                "url": "/images/opt/image1.webp",
+                "alt": "image1",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-21.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/image5.webp",
+                "alt": "image5",
+                "tags": [
+                  "1"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-1.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Glenville Lake Custom Mountain Home 1",
+                "tags": [
+                  "2"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-12.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Outdoor Kitchen and Rock Patio",
+                "tags": [
+                  "4"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage8.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home Acebal Carriage House with Garage8",
+                "tags": [
+                  "3"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-13.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 13",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-32.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 32",
+                "tags": [
+                  "0"
+                ]
+              },
+              {
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-16.webp",
+                "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Lake Glenville Mountain Home 16",
+                "tags": [
+                  "0"
+                ]
+              }
+            ]
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-5fa217f",
+            "elementor-widget",
+            "elementor-widget-gallery"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"5fa217f\"]",
+              "declarations": "--image-border-width:0px;--image-transition-duration:800ms;--content-text-align:center;--content-justify-content:center;--content-padding:20px;--content-transition-duration:800ms;--content-transition-delay:800ms;--galleries-title-color-normal:var( --e-global-color-primary );--galleries-title-color-hover:var( --e-global-color-accent );--galleries-pointer-bg-color-hover:var( --e-global-color-accent );--gallery-title-color-active:#878F99;--galleries-pointer-bg-color-active:#878F99;--galleries-pointer-border-width:2px"
+            },
+            {
+              "selector": "[data-el-id=\"5fa217f\"] .elementor-gallery-title",
+              "declarations": "font-family:\"Helvetica\",sans-serif;font-weight:500;line-height:1.382em;--space-between:21px"
+            },
+            {
+              "selector": "[data-el-id=\"5fa217f\"] .elementor-gallery__titles-container",
+              "declarations": "margin-bottom:21px"
+            }
+          ],
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "scopedCss": []
+}

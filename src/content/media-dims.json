@@ -1,0 +1,2408 @@
+{
+  "angi-super-service-award": {
+    "full": {
+      "file": "/images/opt/ANGI-Super-Service-Award.webp",
+      "w": 1024,
+      "h": 967
+    },
+    "w800": {
+      "file": "/images/opt/ANGI-Super-Service-Award-800w.webp",
+      "w": 800,
+      "h": 755
+    },
+    "w480": {
+      "file": "/images/opt/ANGI-Super-Service-Award-480w.webp",
+      "w": 480,
+      "h": 453
+    }
+  },
+  "bbb-a-plus-square-blue": {
+    "full": {
+      "file": "/images/opt/bbb-a-plus-square-blue.webp",
+      "w": 1024,
+      "h": 1024
+    },
+    "w800": {
+      "file": "/images/opt/bbb-a-plus-square-blue-800w.webp",
+      "w": 800,
+      "h": 800
+    },
+    "w480": {
+      "file": "/images/opt/bbb-a-plus-square-blue-480w.webp",
+      "w": 480,
+      "h": 480
+    }
+  },
+  "chamber": {
+    "full": {
+      "file": "/images/opt/Chamber.webp",
+      "w": 1024,
+      "h": 376
+    },
+    "w800": {
+      "file": "/images/opt/Chamber-800w.webp",
+      "w": 800,
+      "h": 294
+    },
+    "w480": {
+      "file": "/images/opt/Chamber-480w.webp",
+      "w": 480,
+      "h": 176
+    }
+  },
+  "cropped-jch-icon-light": {
+    "full": {
+      "file": "/images/favicon.png",
+      "w": 270,
+      "h": 270
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-bridge": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Bridge.webp",
+      "w": 1400,
+      "h": 979
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Bridge-800w.webp",
+      "w": 800,
+      "h": 560
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Bridge-480w.webp",
+      "w": 480,
+      "h": 336
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-den": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Den.webp",
+      "w": 1024,
+      "h": 576
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Den-800w.webp",
+      "w": 800,
+      "h": 450
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Den-480w.webp",
+      "w": 480,
+      "h": 270
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-favorite": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Favorite.webp",
+      "w": 1400,
+      "h": 788
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Favorite-800w.webp",
+      "w": 800,
+      "h": 450
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Favorite-480w.webp",
+      "w": 480,
+      "h": 270
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-fire": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Fire.webp",
+      "w": 1400,
+      "h": 1053
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Fire-800w.webp",
+      "w": 800,
+      "h": 602
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Fire-480w.webp",
+      "w": 480,
+      "h": 361
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-kitchen": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Kitchen.webp",
+      "w": 1024,
+      "h": 576
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Kitchen-800w.webp",
+      "w": 800,
+      "h": 450
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Kitchen-480w.webp",
+      "w": 480,
+      "h": 270
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-1": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-1.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-1-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-1-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-10": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-10.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-10-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-10-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-11": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-11.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-11-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-11-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-12": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-12.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-12-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-12-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-13": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-13.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-13-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-13-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-14": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-14.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-14-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-14-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-15": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-15.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-15-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-15-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-16": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-16.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-16-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-16-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-17": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-17.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-17-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-17-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-18": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-18.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-18-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-18-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-19": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-19.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-19-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-19-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-2": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-2.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-2-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-2-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-20": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-20.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-20-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-20-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-21": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-21.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-21-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-21-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-22": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-22.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-22-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-22-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-23": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-23.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-23-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-23-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-24": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-24.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-24-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-24-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-25": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-25.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-25-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-25-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-26": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-26.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-26-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-26-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-27": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-27.webp",
+      "w": 1400,
+      "h": 969
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-27-800w.webp",
+      "w": 800,
+      "h": 554
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-27-480w.webp",
+      "w": 480,
+      "h": 332
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-28": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-28.webp",
+      "w": 1400,
+      "h": 954
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-28-800w.webp",
+      "w": 800,
+      "h": 545
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-28-480w.webp",
+      "w": 480,
+      "h": 327
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-29": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-29.webp",
+      "w": 1400,
+      "h": 1095
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-29-800w.webp",
+      "w": 800,
+      "h": 626
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-29-480w.webp",
+      "w": 480,
+      "h": 376
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-3": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-3.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-3-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-3-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-30": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-30.webp",
+      "w": 1400,
+      "h": 1187
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-30-800w.webp",
+      "w": 800,
+      "h": 678
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-30-480w.webp",
+      "w": 480,
+      "h": 407
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-31": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-31.webp",
+      "w": 1400,
+      "h": 959
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-31-800w.webp",
+      "w": 800,
+      "h": 548
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-31-480w.webp",
+      "w": 480,
+      "h": 329
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-32": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-32.webp",
+      "w": 1400,
+      "h": 1348
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-32-800w.webp",
+      "w": 800,
+      "h": 770
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-32-480w.webp",
+      "w": 480,
+      "h": 462
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-33": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-33.webp",
+      "w": 1400,
+      "h": 901
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-33-800w.webp",
+      "w": 800,
+      "h": 515
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-33-480w.webp",
+      "w": 480,
+      "h": 309
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-34": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-34.webp",
+      "w": 1400,
+      "h": 968
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-34-800w.webp",
+      "w": 800,
+      "h": 553
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-34-480w.webp",
+      "w": 480,
+      "h": 332
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-35": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-35.webp",
+      "w": 1400,
+      "h": 919
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-35-800w.webp",
+      "w": 800,
+      "h": 525
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-35-480w.webp",
+      "w": 480,
+      "h": 315
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-36": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-36.webp",
+      "w": 1400,
+      "h": 909
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-36-800w.webp",
+      "w": 800,
+      "h": 519
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-36-480w.webp",
+      "w": 480,
+      "h": 312
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-37": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-37.webp",
+      "w": 1400,
+      "h": 1033
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-37-800w.webp",
+      "w": 800,
+      "h": 590
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-37-480w.webp",
+      "w": 480,
+      "h": 354
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-38": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-38.webp",
+      "w": 1400,
+      "h": 1052
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-38-800w.webp",
+      "w": 800,
+      "h": 601
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-38-480w.webp",
+      "w": 480,
+      "h": 361
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-39": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-39.webp",
+      "w": 1400,
+      "h": 925
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-39-800w.webp",
+      "w": 800,
+      "h": 528
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-39-480w.webp",
+      "w": 480,
+      "h": 317
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-4": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-4.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-4-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-4-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-40": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-40.webp",
+      "w": 1400,
+      "h": 933
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-40-800w.webp",
+      "w": 800,
+      "h": 533
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-40-480w.webp",
+      "w": 480,
+      "h": 320
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-41": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-41.webp",
+      "w": 1400,
+      "h": 1046
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-41-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-41-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-5": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-5.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-5-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-5-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-6": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-6.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-6-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-6-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-7": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-7.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-7-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-7-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-8": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-8.webp",
+      "w": 1296,
+      "h": 1744
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-8-800w.webp",
+      "w": 800,
+      "h": 1077
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-8-480w.webp",
+      "w": 480,
+      "h": 646
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-9": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-9.webp",
+      "w": 1400,
+      "h": 1050
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-9-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-9-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage1": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage1.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage1-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage1-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage10": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage10.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage10-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage10-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage11": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage11.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage11-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage11-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage12": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage12.webp",
+      "w": 717,
+      "h": 960
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage12-480w.webp",
+      "w": 480,
+      "h": 643
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage13": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage13.webp",
+      "w": 717,
+      "h": 960
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage13-480w.webp",
+      "w": 480,
+      "h": 643
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage2": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage2.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage2-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage2-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage3": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage3.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage3-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage3-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage4": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage4.webp",
+      "w": 717,
+      "h": 960
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage4-480w.webp",
+      "w": 480,
+      "h": 643
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage5": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage5.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage5-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage5-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage6": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage6.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage6-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage6-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage7": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage7.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage7-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage7-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage8": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage8.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage8-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage8-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-acebal-carriage-house-with-garage9": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage9.webp",
+      "w": 960,
+      "h": 717
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage9-800w.webp",
+      "w": 800,
+      "h": 598
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage9-480w.webp",
+      "w": 480,
+      "h": 359
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-glenville-lake-custom-mountain-home-1": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-1.webp",
+      "w": 1400,
+      "h": 929
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-1-800w.webp",
+      "w": 800,
+      "h": 531
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-1-480w.webp",
+      "w": 480,
+      "h": 319
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-glenville-lake-custom-mountain-home-2": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-2.webp",
+      "w": 1400,
+      "h": 896
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-2-800w.webp",
+      "w": 800,
+      "h": 512
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-2-480w.webp",
+      "w": 480,
+      "h": 307
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-glenville-lake-custom-mountain-home-3": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-3.webp",
+      "w": 1400,
+      "h": 936
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-3-800w.webp",
+      "w": 800,
+      "h": 535
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-3-480w.webp",
+      "w": 480,
+      "h": 321
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-glenville-lake-custom-mountain-home-4": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-4.webp",
+      "w": 1400,
+      "h": 979
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-4-800w.webp",
+      "w": 800,
+      "h": 560
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-4-480w.webp",
+      "w": 480,
+      "h": 336
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-glenville-lake-custom-mountain-home-5": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-5.webp",
+      "w": 1400,
+      "h": 1045
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-5-800w.webp",
+      "w": 800,
+      "h": 597
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Glenville-Lake-Custom-Mountain-Home-5-480w.webp",
+      "w": 480,
+      "h": 358
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-pilot-knob-lot-2610": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2610.webp",
+      "w": 1242,
+      "h": 843
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2610-800w.webp",
+      "w": 800,
+      "h": 543
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2610-480w.webp",
+      "w": 480,
+      "h": 326
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-pilot-knob-lot-2627": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2627.webp",
+      "w": 1242,
+      "h": 1888
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2627-800w.webp",
+      "w": 800,
+      "h": 1216
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2627-480w.webp",
+      "w": 480,
+      "h": 730
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-pilot-knob-lot-263": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-263.webp",
+      "w": 1242,
+      "h": 830
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-263-800w.webp",
+      "w": 800,
+      "h": 535
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-263-480w.webp",
+      "w": 480,
+      "h": 321
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-pilot-knob-lot-2632": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2632.webp",
+      "w": 1242,
+      "h": 827
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2632-800w.webp",
+      "w": 800,
+      "h": 533
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2632-480w.webp",
+      "w": 480,
+      "h": 320
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-lake-glenville-mountain-home-pilot-knob-lot-268": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-268.webp",
+      "w": 1242,
+      "h": 834
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-268-800w.webp",
+      "w": 800,
+      "h": 537
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-268-480w.webp",
+      "w": 480,
+      "h": 322
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-living": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Living.webp",
+      "w": 1024,
+      "h": 576
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Living-800w.webp",
+      "w": 800,
+      "h": 450
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Living-480w.webp",
+      "w": 480,
+      "h": 270
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-1": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-1.webp",
+      "w": 1400,
+      "h": 925
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-1-800w.webp",
+      "w": 800,
+      "h": 529
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-1-480w.webp",
+      "w": 480,
+      "h": 317
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-10": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-10.webp",
+      "w": 1400,
+      "h": 1287
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-10-800w.webp",
+      "w": 800,
+      "h": 735
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-10-480w.webp",
+      "w": 480,
+      "h": 441
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-11": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-11.webp",
+      "w": 1400,
+      "h": 923
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-11-800w.webp",
+      "w": 800,
+      "h": 528
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-11-480w.webp",
+      "w": 480,
+      "h": 317
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-12": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-12.webp",
+      "w": 1400,
+      "h": 989
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-12-800w.webp",
+      "w": 800,
+      "h": 565
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-12-480w.webp",
+      "w": 480,
+      "h": 339
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-13": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-13.webp",
+      "w": 1400,
+      "h": 933
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-13-800w.webp",
+      "w": 800,
+      "h": 533
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-13-480w.webp",
+      "w": 480,
+      "h": 320
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-14": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-14.webp",
+      "w": 1400,
+      "h": 996
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-14-800w.webp",
+      "w": 800,
+      "h": 569
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-14-480w.webp",
+      "w": 480,
+      "h": 342
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-15": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-15.webp",
+      "w": 1400,
+      "h": 957
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-15-800w.webp",
+      "w": 800,
+      "h": 547
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-15-480w.webp",
+      "w": 480,
+      "h": 328
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-16": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-16.webp",
+      "w": 1400,
+      "h": 990
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-16-800w.webp",
+      "w": 800,
+      "h": 566
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-16-480w.webp",
+      "w": 480,
+      "h": 340
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-17": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-17.webp",
+      "w": 1400,
+      "h": 990
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-17-800w.webp",
+      "w": 800,
+      "h": 566
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-17-480w.webp",
+      "w": 480,
+      "h": 340
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-18": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-18.webp",
+      "w": 1400,
+      "h": 930
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-18-800w.webp",
+      "w": 800,
+      "h": 531
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-18-480w.webp",
+      "w": 480,
+      "h": 319
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-19": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-19.webp",
+      "w": 1400,
+      "h": 905
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-19-800w.webp",
+      "w": 800,
+      "h": 517
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-19-480w.webp",
+      "w": 480,
+      "h": 310
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-2": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-2.webp",
+      "w": 1400,
+      "h": 852
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-2-800w.webp",
+      "w": 800,
+      "h": 487
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-2-480w.webp",
+      "w": 480,
+      "h": 292
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-20": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-20.webp",
+      "w": 1400,
+      "h": 930
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-20-800w.webp",
+      "w": 800,
+      "h": 532
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-20-480w.webp",
+      "w": 480,
+      "h": 319
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-21": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-21.webp",
+      "w": 1400,
+      "h": 886
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-21-800w.webp",
+      "w": 800,
+      "h": 506
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-21-480w.webp",
+      "w": 480,
+      "h": 304
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-22": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-22.webp",
+      "w": 1400,
+      "h": 916
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-22-800w.webp",
+      "w": 800,
+      "h": 523
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-22-480w.webp",
+      "w": 480,
+      "h": 314
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-3": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-3.webp",
+      "w": 1400,
+      "h": 962
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-3-800w.webp",
+      "w": 800,
+      "h": 550
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-3-480w.webp",
+      "w": 480,
+      "h": 330
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-4": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-4.webp",
+      "w": 1400,
+      "h": 968
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-4-800w.webp",
+      "w": 800,
+      "h": 553
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-4-480w.webp",
+      "w": 480,
+      "h": 332
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-5": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-5.webp",
+      "w": 1400,
+      "h": 893
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-5-800w.webp",
+      "w": 800,
+      "h": 510
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-5-480w.webp",
+      "w": 480,
+      "h": 306
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-6": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-6.webp",
+      "w": 1400,
+      "h": 928
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-6-800w.webp",
+      "w": 800,
+      "h": 530
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-6-480w.webp",
+      "w": 480,
+      "h": 318
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-7": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-7.webp",
+      "w": 1400,
+      "h": 981
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-7-800w.webp",
+      "w": 800,
+      "h": 560
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-7-480w.webp",
+      "w": 480,
+      "h": 336
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-8": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-8.webp",
+      "w": 1400,
+      "h": 1053
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-8-800w.webp",
+      "w": 800,
+      "h": 602
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-8-480w.webp",
+      "w": 480,
+      "h": 361
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-outdoor-kitchen-and-rock-patio-9": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-9.webp",
+      "w": 1400,
+      "h": 995
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-9-800w.webp",
+      "w": 800,
+      "h": 568
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-9-480w.webp",
+      "w": 480,
+      "h": 341
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-porches": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Porches.webp",
+      "w": 1400,
+      "h": 970
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Porches-800w.webp",
+      "w": 800,
+      "h": 554
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Porches-480w.webp",
+      "w": 480,
+      "h": 333
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-shake": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Shake.webp",
+      "w": 960,
+      "h": 720
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Shake-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Shake-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-snow": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Snow.webp",
+      "w": 1400,
+      "h": 700
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Snow-800w.webp",
+      "w": 800,
+      "h": 400
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Snow-480w.webp",
+      "w": 480,
+      "h": 240
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-1": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-1.webp",
+      "w": 1400,
+      "h": 1867
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-1-800w.webp",
+      "w": 800,
+      "h": 1067
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-1-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-10": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-10.webp",
+      "w": 720,
+      "h": 960
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-10-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-11": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-11.webp",
+      "w": 1400,
+      "h": 1867
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-11-800w.webp",
+      "w": 800,
+      "h": 1067
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-11-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-12": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-12.webp",
+      "w": 1400,
+      "h": 1867
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-12-800w.webp",
+      "w": 800,
+      "h": 1067
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-12-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-13": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-13.webp",
+      "w": 720,
+      "h": 960
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-13-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-14": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-14.webp",
+      "w": 1400,
+      "h": 1867
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-14-800w.webp",
+      "w": 800,
+      "h": 1067
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-14-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-2": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-2.webp",
+      "w": 1400,
+      "h": 1867
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-2-800w.webp",
+      "w": 800,
+      "h": 1067
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-2-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-3": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-3.webp",
+      "w": 1280,
+      "h": 720
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-3-800w.webp",
+      "w": 800,
+      "h": 450
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-3-480w.webp",
+      "w": 480,
+      "h": 270
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-4": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-4.webp",
+      "w": 539,
+      "h": 540
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-5": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-5.webp",
+      "w": 960,
+      "h": 720
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-5-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-5-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-6": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-6.webp",
+      "w": 1400,
+      "h": 1867
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-6-800w.webp",
+      "w": 800,
+      "h": 1067
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-6-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-7": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-7.webp",
+      "w": 960,
+      "h": 720
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-7-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-7-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-8": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-8.webp",
+      "w": 720,
+      "h": 960
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-8-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "custom-luxury-home-builder-highlands-nc-jennings-custom-homes-team-9": {
+    "full": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-9.webp",
+      "w": 1400,
+      "h": 1867
+    },
+    "w800": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-9-800w.webp",
+      "w": 800,
+      "h": 1067
+    },
+    "w480": {
+      "file": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-9-480w.webp",
+      "w": 480,
+      "h": 640
+    }
+  },
+  "favicon": {
+    "full": {
+      "file": "/images/favicon.png",
+      "w": 270,
+      "h": 270
+    }
+  },
+  "image0-1": {
+    "full": {
+      "file": "/images/opt/image0-1.webp",
+      "w": 512,
+      "h": 512
+    }
+  },
+  "image0-3": {
+    "full": {
+      "file": "/images/opt/image0-3.webp",
+      "w": 1024,
+      "h": 650
+    },
+    "w800": {
+      "file": "/images/opt/image0-3-800w.webp",
+      "w": 800,
+      "h": 508
+    },
+    "w480": {
+      "file": "/images/opt/image0-3-480w.webp",
+      "w": 480,
+      "h": 305
+    }
+  },
+  "image1": {
+    "full": {
+      "file": "/images/opt/image1.webp",
+      "w": 1024,
+      "h": 638
+    },
+    "w800": {
+      "file": "/images/opt/image1-800w.webp",
+      "w": 800,
+      "h": 498
+    },
+    "w480": {
+      "file": "/images/opt/image1-480w.webp",
+      "w": 480,
+      "h": 299
+    }
+  },
+  "image10": {
+    "full": {
+      "file": "/images/opt/image10.webp",
+      "w": 1024,
+      "h": 653
+    },
+    "w800": {
+      "file": "/images/opt/image10-800w.webp",
+      "w": 800,
+      "h": 510
+    },
+    "w480": {
+      "file": "/images/opt/image10-480w.webp",
+      "w": 480,
+      "h": 306
+    }
+  },
+  "image11": {
+    "full": {
+      "file": "/images/opt/image11.webp",
+      "w": 1024,
+      "h": 636
+    },
+    "w800": {
+      "file": "/images/opt/image11-800w.webp",
+      "w": 800,
+      "h": 497
+    },
+    "w480": {
+      "file": "/images/opt/image11-480w.webp",
+      "w": 480,
+      "h": 298
+    }
+  },
+  "image12": {
+    "full": {
+      "file": "/images/opt/image12.webp",
+      "w": 1024,
+      "h": 653
+    },
+    "w800": {
+      "file": "/images/opt/image12-800w.webp",
+      "w": 800,
+      "h": 510
+    },
+    "w480": {
+      "file": "/images/opt/image12-480w.webp",
+      "w": 480,
+      "h": 306
+    }
+  },
+  "image13": {
+    "full": {
+      "file": "/images/opt/image13.webp",
+      "w": 1024,
+      "h": 644
+    },
+    "w800": {
+      "file": "/images/opt/image13-800w.webp",
+      "w": 800,
+      "h": 503
+    },
+    "w480": {
+      "file": "/images/opt/image13-480w.webp",
+      "w": 480,
+      "h": 302
+    }
+  },
+  "image14": {
+    "full": {
+      "file": "/images/opt/image14.webp",
+      "w": 1024,
+      "h": 642
+    },
+    "w800": {
+      "file": "/images/opt/image14-800w.webp",
+      "w": 800,
+      "h": 502
+    },
+    "w480": {
+      "file": "/images/opt/image14-480w.webp",
+      "w": 480,
+      "h": 301
+    }
+  },
+  "image15": {
+    "full": {
+      "file": "/images/opt/image15.webp",
+      "w": 1024,
+      "h": 646
+    },
+    "w800": {
+      "file": "/images/opt/image15-800w.webp",
+      "w": 800,
+      "h": 505
+    },
+    "w480": {
+      "file": "/images/opt/image15-480w.webp",
+      "w": 480,
+      "h": 303
+    }
+  },
+  "image3": {
+    "full": {
+      "file": "/images/opt/image3.webp",
+      "w": 1024,
+      "h": 644
+    },
+    "w800": {
+      "file": "/images/opt/image3-800w.webp",
+      "w": 800,
+      "h": 503
+    },
+    "w480": {
+      "file": "/images/opt/image3-480w.webp",
+      "w": 480,
+      "h": 302
+    }
+  },
+  "image4": {
+    "full": {
+      "file": "/images/opt/image4.webp",
+      "w": 1024,
+      "h": 645
+    },
+    "w800": {
+      "file": "/images/opt/image4-800w.webp",
+      "w": 800,
+      "h": 504
+    },
+    "w480": {
+      "file": "/images/opt/image4-480w.webp",
+      "w": 480,
+      "h": 302
+    }
+  },
+  "image5": {
+    "full": {
+      "file": "/images/opt/image5.webp",
+      "w": 1024,
+      "h": 653
+    },
+    "w800": {
+      "file": "/images/opt/image5-800w.webp",
+      "w": 800,
+      "h": 510
+    },
+    "w480": {
+      "file": "/images/opt/image5-480w.webp",
+      "w": 480,
+      "h": 306
+    }
+  },
+  "image6": {
+    "full": {
+      "file": "/images/opt/image6.webp",
+      "w": 1024,
+      "h": 638
+    },
+    "w800": {
+      "file": "/images/opt/image6-800w.webp",
+      "w": 800,
+      "h": 498
+    },
+    "w480": {
+      "file": "/images/opt/image6-480w.webp",
+      "w": 480,
+      "h": 299
+    }
+  },
+  "image7": {
+    "full": {
+      "file": "/images/opt/image7.webp",
+      "w": 1024,
+      "h": 634
+    },
+    "w800": {
+      "file": "/images/opt/image7-800w.webp",
+      "w": 800,
+      "h": 495
+    },
+    "w480": {
+      "file": "/images/opt/image7-480w.webp",
+      "w": 480,
+      "h": 297
+    }
+  },
+  "image8": {
+    "full": {
+      "file": "/images/opt/image8.webp",
+      "w": 1024,
+      "h": 648
+    },
+    "w800": {
+      "file": "/images/opt/image8-800w.webp",
+      "w": 800,
+      "h": 506
+    },
+    "w480": {
+      "file": "/images/opt/image8-480w.webp",
+      "w": 480,
+      "h": 304
+    }
+  },
+  "image9": {
+    "full": {
+      "file": "/images/opt/image9.webp",
+      "w": 1024,
+      "h": 644
+    },
+    "w800": {
+      "file": "/images/opt/image9-800w.webp",
+      "w": 800,
+      "h": 503
+    },
+    "w480": {
+      "file": "/images/opt/image9-480w.webp",
+      "w": 480,
+      "h": 302
+    }
+  },
+  "jch-logo": {
+    "full": {
+      "file": "/images/JCH-Logo.svg",
+      "w": 2312,
+      "h": 1048
+    }
+  },
+  "jennings.drone_.lonesome.valley-1": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-1.webp",
+      "w": 1200,
+      "h": 900
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-1-800w.webp",
+      "w": 800,
+      "h": 600
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-1-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "jennings.drone_.lonesome.valley-10": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-10.webp",
+      "w": 1200,
+      "h": 876
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-10-800w.webp",
+      "w": 800,
+      "h": 584
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-10-480w.webp",
+      "w": 480,
+      "h": 350
+    }
+  },
+  "jennings.drone_.lonesome.valley-11": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-11.webp",
+      "w": 1136,
+      "h": 760
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-11-800w.webp",
+      "w": 800,
+      "h": 535
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-11-480w.webp",
+      "w": 480,
+      "h": 321
+    }
+  },
+  "jennings.drone_.lonesome.valley-2": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-2.webp",
+      "w": 1200,
+      "h": 1129
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-2-800w.webp",
+      "w": 800,
+      "h": 753
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-2-480w.webp",
+      "w": 480,
+      "h": 452
+    }
+  },
+  "jennings.drone_.lonesome.valley-3": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-3.webp",
+      "w": 1200,
+      "h": 761
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-3-800w.webp",
+      "w": 800,
+      "h": 507
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-3-480w.webp",
+      "w": 480,
+      "h": 304
+    }
+  },
+  "jennings.drone_.lonesome.valley-6": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-6.webp",
+      "w": 1200,
+      "h": 922
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-6-800w.webp",
+      "w": 800,
+      "h": 615
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-6-480w.webp",
+      "w": 480,
+      "h": 369
+    }
+  },
+  "jennings.drone_.lonesome.valley-8": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-8.webp",
+      "w": 1200,
+      "h": 714
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-8-800w.webp",
+      "w": 800,
+      "h": 476
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-8-480w.webp",
+      "w": 480,
+      "h": 286
+    }
+  },
+  "jennings.drone_.lonesome.valley-9": {
+    "full": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-9.webp",
+      "w": 1200,
+      "h": 899
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-9-800w.webp",
+      "w": 800,
+      "h": 599
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Drone_.Lonesome.Valley-9-480w.webp",
+      "w": 480,
+      "h": 360
+    }
+  },
+  "jennings.lonesome.valley-22": {
+    "full": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-22.webp",
+      "w": 1200,
+      "h": 794
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-22-800w.webp",
+      "w": 800,
+      "h": 529
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-22-480w.webp",
+      "w": 480,
+      "h": 318
+    }
+  },
+  "jennings.lonesome.valley-23": {
+    "full": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-23.webp",
+      "w": 1200,
+      "h": 869
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-23-800w.webp",
+      "w": 800,
+      "h": 579
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-23-480w.webp",
+      "w": 480,
+      "h": 348
+    }
+  },
+  "jennings.lonesome.valley-24": {
+    "full": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-24.webp",
+      "w": 1200,
+      "h": 779
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-24-800w.webp",
+      "w": 800,
+      "h": 519
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-24-480w.webp",
+      "w": 480,
+      "h": 312
+    }
+  },
+  "jennings.lonesome.valley-26": {
+    "full": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-26.webp",
+      "w": 1200,
+      "h": 928
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-26-800w.webp",
+      "w": 800,
+      "h": 619
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-26-480w.webp",
+      "w": 480,
+      "h": 371
+    }
+  },
+  "jennings.lonesome.valley-27": {
+    "full": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-27.webp",
+      "w": 1200,
+      "h": 783
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-27-800w.webp",
+      "w": 800,
+      "h": 522
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-27-480w.webp",
+      "w": 480,
+      "h": 313
+    }
+  },
+  "jennings.lonesome.valley-28": {
+    "full": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-28.webp",
+      "w": 1200,
+      "h": 792
+    },
+    "w800": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-28-800w.webp",
+      "w": 800,
+      "h": 528
+    },
+    "w480": {
+      "file": "/images/opt/Jennings.Lonesome.Valley-28-480w.webp",
+      "w": 480,
+      "h": 317
+    }
+  },
+  "monarch-mountain-foundations-logo-square": {
+    "full": {
+      "file": "/images/Monarch-Mountain-Foundations-Logo-Square.svg",
+      "w": 2160,
+      "h": 2160
+    }
+  },
+  "nhba-logo": {
+    "full": {
+      "file": "/images/opt/nhba-logo.webp",
+      "w": 500,
+      "h": 500
+    }
+  },
+  "smhba-logo": {
+    "full": {
+      "file": "/images/opt/SMHBA-logo.webp",
+      "w": 533,
+      "h": 139
+    }
+  }
+}

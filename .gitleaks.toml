@@ -1,0 +1,47 @@
+title = "Jennings Custom Homes Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "resend-api-key"
+description = "Resend API Key"
+regex = '''\bre_[A-Za-z0-9]{8,}_[A-Za-z0-9]{16,}\b'''
+entropy = 3.0
+
+[[rules]]
+id = "posthog-personal-api-key"
+description = "PostHog Personal API Key"
+regex = '''\bphx_[A-Za-z0-9_-]{20,}\b'''
+
+[[rules]]
+id = "posthog-project-key"
+description = "PostHog Project Key"
+regex = '''\bphc_[A-Za-z0-9_-]{20,}\b'''
+
+[[rules]]
+id = "sentry-auth-token"
+description = "Sentry Auth Token"
+regex = '''\bsntry[su]_[A-Za-z0-9+/=._-]{20,}'''
+
+[[rules]]
+id = "convex-deploy-key"
+description = "Convex Deploy Key"
+regex = '''\b(?:prod|dev|preview|project):[a-z0-9-]+(?::[a-z0-9-]+)?\|[A-Za-z0-9+/=_-]{20,}'''
+
+[[rules]]
+id = "cloudflare-api-token"
+description = "Cloudflare API Token Assignment"
+regex = '''(?i)\b(?:CLOUDFLARE|CF)_API_TOKEN['"]?\s*[:=]\s*['"]?([A-Za-z0-9_-]{30,})['"]?'''
+secretGroup = 1
+
+[[rules]]
+id = "app-hmac-ingest-secret"
+description = "App HMAC / Convex Ingest / Varlock Env Secret Assignment"
+regex = '''(?i)\b(?:CONVEX_INGEST_SECRET|FORM_HMAC_SECRET|_?VARLOCK_ENV_KEY)['"]?\s*[:=]\s*['"]?([A-Za-z0-9+/=_-]{24,})['"]?'''
+secretGroup = 1
+
+[allowlist]
+paths = [
+  '''bun\.lock$''',
+]

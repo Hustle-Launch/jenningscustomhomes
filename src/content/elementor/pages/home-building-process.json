@@ -1,0 +1,1067 @@
+{
+  "documentId": "wp-page:272",
+  "postId": 272,
+  "slug": "home-building-process",
+  "title": "Process – Jennings Custom Homes",
+  "docType": "wp-page",
+  "kitId": 4,
+  "sourceMode": "live-dom",
+  "pageSettings": {
+    "template": "default"
+  },
+  "seo": {
+    "title": "Process – Jennings Custom Homes",
+    "description": "",
+    "canonical": "https://www.jenningscustomhomes.com/home-building-process/",
+    "robots": "max-image-preview:large",
+    "sourcePlugin": "live-dom"
+  },
+  "elements": [
+    {
+      "id": "1cc31e6",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "full"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-1cc31e6",
+        "e-con-full",
+        "e-flex",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"1cc31e6\"]",
+          "declarations": "--display:flex;--min-height:84dvh;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+        },
+        {
+          "selector": "[data-el-id=\"1cc31e6\"]",
+          "declarations": "background-color:var(--e-global-color-7577de6)"
+        }
+      ],
+      "elements": [
+        {
+          "id": "f2007be",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "background_background": "slideshow",
+            "background_slideshow_gallery": [
+              {
+                "id": 54,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Bridge.webp"
+              },
+              {
+                "id": 58,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Kitchen.webp"
+              },
+              {
+                "id": 117,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-4.webp"
+              },
+              {
+                "id": 129,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Outdoor-Kitchen-and-Rock-Patio-16.webp"
+              },
+              {
+                "id": 139,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-4.webp"
+              },
+              {
+                "id": 159,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-24.webp"
+              },
+              {
+                "id": 184,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-268.webp"
+              },
+              {
+                "id": 208,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Pilot-Knob-Lot-2632.webp"
+              },
+              {
+                "id": 216,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage2.webp"
+              },
+              {
+                "id": 219,
+                "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Lake-Glenville-Mountain-Home-Acebal-Carriage-House-with-Garage5.webp"
+              }
+            ],
+            "container_type": "flex",
+            "content_width": "boxed",
+            "promote_hero_image": true,
+            "background_slideshow_slide_duration": 8000,
+            "background_slideshow_transition_duration": 1000,
+            "background_slideshow_lazyload": "yes",
+            "background_slideshow_ken_burns": "yes",
+            "background_slideshow_ken_burns_zoom_direction": "out",
+            "motion_fx_motion_fx_scrolling": "yes",
+            "background_slideshow_loop": "yes",
+            "background_slideshow_slide_transition": "fade",
+            "motion_fx_devices": [
+              "desktop",
+              "tablet",
+              "mobile"
+            ]
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-f2007be",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"f2007be\"]",
+              "declarations": "--display:flex;--min-height:84dvh;--justify-content:flex-end;--gap:21px 21px;--row-gap:21px;--column-gap:21px;--overlay-opacity:0.86;--padding-top:84px;--padding-bottom:84px;--padding-left:0px;--padding-right:0px"
+            },
+            {
+              "selector": "[data-el-id=\"f2007be\"]::before, [data-el-id=\"f2007be\"] > .elementor-background-video-container::before, [data-el-id=\"f2007be\"] > [data-el-part=\"container\"] > .elementor-background-video-container::before, [data-el-id=\"f2007be\"] > .elementor-background-slideshow::before, [data-el-id=\"f2007be\"] > [data-el-part=\"container\"] > .elementor-background-slideshow::before",
+              "declarations": "background-color:transparent;--background-overlay:'';background-image:linear-gradient(0deg,var(--e-global-color-7577de6) 0%,#00000000 66%)"
+            },
+            {
+              "selector": "[data-el-id=\"f2007be\"] .elementor-background-slideshow__slide__image",
+              "declarations": "background-size:cover;background-position:center center"
+            }
+          ],
+          "elements": [
+            {
+              "id": "20ec5b3",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "boxed",
+                "motion_fx_motion_fx_scrolling": "yes",
+                "motion_fx_translateY_effect": "yes",
+                "motion_fx_translateY_speed": {
+                  "unit": "px",
+                  "size": 2,
+                  "sizes": []
+                },
+                "motion_fx_translateY_affectedRange": {
+                  "unit": "%",
+                  "size": "",
+                  "sizes": {
+                    "start": 0,
+                    "end": 100
+                  }
+                },
+                "motion_fx_devices": [
+                  "desktop",
+                  "tablet",
+                  "mobile"
+                ]
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-20ec5b3",
+                "e-flex",
+                "e-con-boxed",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"20ec5b3\"]",
+                  "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "15a7684",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "skin": "default",
+                  "settings": {
+                    "_animation": "fadeInUp",
+                    "header_size": "h1",
+                    "title": "The Jennings Custom Homes Building Experience"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-15a7684",
+                    "elementor-invisible",
+                    "elementor-widget",
+                    "elementor-widget-heading"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"15a7684\"] .elementor-heading-title",
+                      "declarations": "color:var(--e-global-color-044ef24)"
+                    }
+                  ],
+                  "elements": []
+                },
+                {
+                  "id": "e9d70b9",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "skin": "default",
+                  "settings": {
+                    "_animation": "fadeInUp",
+                    "editor": "<p>At Jennings Custom Homes, we understand that building your dream home is a significant investment, both financially and emotionally. That’s why we’ve developed a comprehensive and transparent building process that ensures a seamless journey from concept to completion. Our team of experts will guide you through every step, ensuring that your vision becomes a reality with uncompromising quality and attention to detail.</p>"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-e9d70b9",
+                    "elementor-invisible",
+                    "elementor-widget",
+                    "elementor-widget-text-editor"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"e9d70b9\"]",
+                      "declarations": "color:var(--e-global-color-044ef24)"
+                    }
+                  ],
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b17c2ea",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "boxed"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-b17c2ea",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"b17c2ea\"]",
+          "declarations": "--display:flex"
+        },
+        {
+          "selector": "[data-el-id=\"b17c2ea\"]",
+          "declarations": "background-color:var(--e-global-color-044ef24)"
+        }
+      ],
+      "elements": [
+        {
+          "id": "957e5ce",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-957e5ce",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"957e5ce\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "3d10358",
+              "elType": "widget",
+              "widgetType": "icon",
+              "skin": "default",
+              "settings": {
+                "icon_name": "e-font-icon-svg e-fas-comments",
+                "selected_icon": {
+                  "value": "e-font-icon-svg e-fas-comments"
+                }
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-3d10358",
+                "elementor-view-default",
+                "elementor-widget",
+                "elementor-widget-icon"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"3d10358\"] .elementor-icon-wrapper",
+                  "declarations": "text-align:center"
+                }
+              ],
+              "elements": []
+            },
+            {
+              "id": "0978d92",
+              "elType": "widget",
+              "widgetType": "heading",
+              "skin": "default",
+              "settings": {
+                "header_size": "h2",
+                "title": "Initial Consultation"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-0978d92",
+                "elementor-widget",
+                "elementor-widget-heading"
+              ],
+              "scopedCss": [],
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "9a91d0c",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "skin": "default",
+          "settings": {
+            "editor": "The journey begins with an in-depth consultation, where we take the time to understand your unique needs, preferences, and lifestyle. We’ll discuss your design inspirations, desired features, and budget considerations. This initial meeting allows us to establish a strong foundation for open communication and collaboration."
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-9a91d0c",
+            "elementor-widget",
+            "elementor-widget-text-editor"
+          ],
+          "scopedCss": [],
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "9398759",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "shape_divider_top": "triangle-asymmetrical",
+        "shape_top": {
+          "type": "tilt",
+          "color": "var(--e-global-color-044ef24)",
+          "flip": false,
+          "negative": false
+        }
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-9398759",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"9398759\"]",
+          "declarations": "--display:flex"
+        },
+        {
+          "selector": "[data-el-id=\"9398759\"]",
+          "declarations": "background-color:#FAFAFA"
+        },
+        {
+          "selector": "[data-el-id=\"9398759\"] > .elementor-shape-top .elementor-shape-fill, [data-el-id=\"9398759\"] > [data-el-part=\"container\"] > .elementor-shape-top .elementor-shape-fill",
+          "declarations": "fill:var(--e-global-color-044ef24)"
+        },
+        {
+          "selector": "[data-el-id=\"9398759\"] > .elementor-shape-top svg, [data-el-id=\"9398759\"] > [data-el-part=\"container\"] > .elementor-shape-top svg",
+          "declarations": "height:3.7em"
+        }
+      ],
+      "elements": [
+        {
+          "id": "85f81c1",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-85f81c1",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"85f81c1\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:flex-end;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "d2fb21c",
+              "elType": "widget",
+              "widgetType": "heading",
+              "skin": "default",
+              "settings": {
+                "header_size": "h2",
+                "title": "Design and Planning"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-d2fb21c",
+                "elementor-widget",
+                "elementor-widget-heading"
+              ],
+              "scopedCss": [],
+              "elements": []
+            },
+            {
+              "id": "b05a924",
+              "elType": "widget",
+              "widgetType": "icon",
+              "skin": "default",
+              "settings": {
+                "icon_name": "e-font-icon-svg e-fas-pencil-ruler",
+                "selected_icon": {
+                  "value": "e-font-icon-svg e-fas-pencil-ruler"
+                }
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-b05a924",
+                "elementor-view-default",
+                "elementor-widget",
+                "elementor-widget-icon"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"b05a924\"] .elementor-icon-wrapper",
+                  "declarations": "text-align:center"
+                }
+              ],
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "d7d2077",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "skin": "default",
+          "settings": {
+            "editor": "Once we have a clear understanding of your vision, our team of architects and designers will work closely with you to create a custom home design that perfectly reflects your style and requirements. We’ll explore various floor plans, architectural styles, and material selections, ensuring that every aspect of your home is tailored to your preferences."
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-d7d2077",
+            "elementor-widget",
+            "elementor-widget-text-editor"
+          ],
+          "scopedCss": [],
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "dbc0773",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "shape_divider_top": "triangle-asymmetrical",
+        "shape_top": {
+          "type": "tilt",
+          "color": "#FAFAFA",
+          "flip": false,
+          "negative": false
+        }
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-dbc0773",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"dbc0773\"]",
+          "declarations": "--display:flex"
+        },
+        {
+          "selector": "[data-el-id=\"dbc0773\"]",
+          "declarations": "background-color:var(--e-global-color-044ef24)"
+        },
+        {
+          "selector": "[data-el-id=\"dbc0773\"] > .elementor-shape-top .elementor-shape-fill, [data-el-id=\"dbc0773\"] > [data-el-part=\"container\"] > .elementor-shape-top .elementor-shape-fill",
+          "declarations": "fill:#FAFAFA"
+        },
+        {
+          "selector": "[data-el-id=\"dbc0773\"] > .elementor-shape-top svg, [data-el-id=\"dbc0773\"] > [data-el-part=\"container\"] > .elementor-shape-top svg",
+          "declarations": "height:3.7em;transform:translateX(-50%) rotateY(180deg)"
+        }
+      ],
+      "elements": [
+        {
+          "id": "77645b2",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-77645b2",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"77645b2\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "1374337",
+              "elType": "widget",
+              "widgetType": "icon",
+              "skin": "default",
+              "settings": {
+                "icon_name": "e-font-icon-svg e-fas-map-marked-alt",
+                "selected_icon": {
+                  "value": "e-font-icon-svg e-fas-map-marked-alt"
+                }
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-1374337",
+                "elementor-view-default",
+                "elementor-widget",
+                "elementor-widget-icon"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"1374337\"] .elementor-icon-wrapper",
+                  "declarations": "text-align:center"
+                }
+              ],
+              "elements": []
+            },
+            {
+              "id": "8aa7a7d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "skin": "default",
+              "settings": {
+                "header_size": "h2",
+                "title": "Site Selection and Preparation"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-8aa7a7d",
+                "elementor-widget",
+                "elementor-widget-heading"
+              ],
+              "scopedCss": [],
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "b6e7c25",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "skin": "default",
+          "settings": {
+            "editor": "With your input, we’ll help you choose the perfect lot or site for your new home, taking into consideration factors such as location, views, and topography. Our team will then handle all necessary site preparations, including grading, utilities, and any required permits or approvals."
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-b6e7c25",
+            "elementor-widget",
+            "elementor-widget-text-editor"
+          ],
+          "scopedCss": [],
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "a7d8d0e",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "shape_divider_top": "triangle-asymmetrical",
+        "shape_top": {
+          "type": "tilt",
+          "color": "var(--e-global-color-044ef24)",
+          "flip": false,
+          "negative": false
+        }
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-a7d8d0e",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"a7d8d0e\"]",
+          "declarations": "--display:flex"
+        },
+        {
+          "selector": "[data-el-id=\"a7d8d0e\"]",
+          "declarations": "background-color:#FAFAFA"
+        },
+        {
+          "selector": "[data-el-id=\"a7d8d0e\"] > .elementor-shape-top .elementor-shape-fill, [data-el-id=\"a7d8d0e\"] > [data-el-part=\"container\"] > .elementor-shape-top .elementor-shape-fill",
+          "declarations": "fill:var(--e-global-color-044ef24)"
+        },
+        {
+          "selector": "[data-el-id=\"a7d8d0e\"] > .elementor-shape-top svg, [data-el-id=\"a7d8d0e\"] > [data-el-part=\"container\"] > .elementor-shape-top svg",
+          "declarations": "height:3.7em"
+        }
+      ],
+      "elements": [
+        {
+          "id": "9cbbaf5",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-9cbbaf5",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"9cbbaf5\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:flex-end;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "2e63e02",
+              "elType": "widget",
+              "widgetType": "heading",
+              "skin": "default",
+              "settings": {
+                "header_size": "h2",
+                "title": "Construction Phase"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-2e63e02",
+                "elementor-widget",
+                "elementor-widget-heading"
+              ],
+              "scopedCss": [],
+              "elements": []
+            },
+            {
+              "id": "0310516",
+              "elType": "widget",
+              "widgetType": "icon",
+              "skin": "default",
+              "settings": {
+                "icon_name": "e-font-icon-svg e-fas-hard-hat",
+                "selected_icon": {
+                  "value": "e-font-icon-svg e-fas-hard-hat"
+                }
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-0310516",
+                "elementor-view-default",
+                "elementor-widget",
+                "elementor-widget-icon"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"0310516\"] .elementor-icon-wrapper",
+                  "declarations": "text-align:center"
+                }
+              ],
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "6841d48",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "skin": "default",
+          "settings": {
+            "editor": "As construction begins, our experienced project managers will oversee every aspect of the build, ensuring that our skilled craftsmen adhere to the highest standards of quality and craftsmanship. We’ll keep you informed throughout the process, providing regular updates and addressing any concerns or questions you may have."
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-6841d48",
+            "elementor-widget",
+            "elementor-widget-text-editor"
+          ],
+          "scopedCss": [],
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "bcb18e0",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "shape_divider_top": "triangle-asymmetrical",
+        "shape_top": {
+          "type": "tilt",
+          "color": "#FAFAFA",
+          "flip": false,
+          "negative": false
+        }
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-bcb18e0",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"bcb18e0\"]",
+          "declarations": "--display:flex"
+        },
+        {
+          "selector": "[data-el-id=\"bcb18e0\"]",
+          "declarations": "background-color:var(--e-global-color-044ef24)"
+        },
+        {
+          "selector": "[data-el-id=\"bcb18e0\"] > .elementor-shape-top .elementor-shape-fill, [data-el-id=\"bcb18e0\"] > [data-el-part=\"container\"] > .elementor-shape-top .elementor-shape-fill",
+          "declarations": "fill:#FAFAFA"
+        },
+        {
+          "selector": "[data-el-id=\"bcb18e0\"] > .elementor-shape-top svg, [data-el-id=\"bcb18e0\"] > [data-el-part=\"container\"] > .elementor-shape-top svg",
+          "declarations": "height:3.7em;transform:translateX(-50%) rotateY(180deg)"
+        }
+      ],
+      "elements": [
+        {
+          "id": "426cbe1",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-426cbe1",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"426cbe1\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "3a2d038",
+              "elType": "widget",
+              "widgetType": "icon",
+              "skin": "default",
+              "settings": {
+                "icon_name": "e-font-icon-svg e-fas-paint-roller",
+                "selected_icon": {
+                  "value": "e-font-icon-svg e-fas-paint-roller"
+                }
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-3a2d038",
+                "elementor-view-default",
+                "elementor-widget",
+                "elementor-widget-icon"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"3a2d038\"] .elementor-icon-wrapper",
+                  "declarations": "text-align:center"
+                }
+              ],
+              "elements": []
+            },
+            {
+              "id": "135338d",
+              "elType": "widget",
+              "widgetType": "heading",
+              "skin": "default",
+              "settings": {
+                "header_size": "h2",
+                "title": "Finishes + Materials"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-135338d",
+                "elementor-widget",
+                "elementor-widget-heading"
+              ],
+              "scopedCss": [],
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "107e047",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "skin": "default",
+          "settings": {
+            "editor": "One of the most exciting parts of the building process is selecting the finishes and materials that will bring your dream home to life. Our local showroom and strong relationships with trusted suppliers will make this process seamless and enjoyable. Our team will guide you through the selection process, offering expert advice and ensuring that every choice aligns with your vision."
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-107e047",
+            "elementor-widget",
+            "elementor-widget-text-editor"
+          ],
+          "scopedCss": [],
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "60481ac",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "boxed",
+        "shape_divider_top": "triangle-asymmetrical",
+        "shape_top": {
+          "type": "tilt",
+          "color": "var(--e-global-color-044ef24)",
+          "flip": false,
+          "negative": false
+        }
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-60481ac",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"60481ac\"]",
+          "declarations": "--display:flex"
+        },
+        {
+          "selector": "[data-el-id=\"60481ac\"]",
+          "declarations": "background-color:#FAFAFA"
+        },
+        {
+          "selector": "[data-el-id=\"60481ac\"] > .elementor-shape-top .elementor-shape-fill, [data-el-id=\"60481ac\"] > [data-el-part=\"container\"] > .elementor-shape-top .elementor-shape-fill",
+          "declarations": "fill:var(--e-global-color-044ef24)"
+        },
+        {
+          "selector": "[data-el-id=\"60481ac\"] > .elementor-shape-top svg, [data-el-id=\"60481ac\"] > [data-el-part=\"container\"] > .elementor-shape-top svg",
+          "declarations": "height:3.7em"
+        }
+      ],
+      "elements": [
+        {
+          "id": "44f945d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-44f945d",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"44f945d\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:flex-end;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "2d704c1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "skin": "default",
+              "settings": {
+                "header_size": "h2",
+                "title": "Final Walkthrough + Delivery"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-2d704c1",
+                "elementor-widget",
+                "elementor-widget-heading"
+              ],
+              "scopedCss": [],
+              "elements": []
+            },
+            {
+              "id": "1ab960e",
+              "elType": "widget",
+              "widgetType": "icon",
+              "skin": "default",
+              "settings": {
+                "icon_name": "e-font-icon-svg e-fas-file-signature",
+                "selected_icon": {
+                  "value": "e-font-icon-svg e-fas-file-signature"
+                }
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-1ab960e",
+                "elementor-view-default",
+                "elementor-widget",
+                "elementor-widget-icon"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"1ab960e\"] .elementor-icon-wrapper",
+                  "declarations": "text-align:center"
+                }
+              ],
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "18a5025",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "skin": "default",
+          "settings": {
+            "editor": "As your home nears completion, we’ll conduct a thorough final walkthrough to ensure that every detail meets our exacting standards. Once you’ve given your approval, we’ll proudly hand over the keys to your stunning new custom home, ready for you to create lasting memories."
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-18a5025",
+            "elementor-widget",
+            "elementor-widget-text-editor"
+          ],
+          "scopedCss": [],
+          "elements": []
+        }
+      ]
+    },
+    {
+      "id": "f484e06",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "container_type": "flex",
+        "content_width": "boxed"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-f484e06",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"f484e06\"]",
+          "declarations": "--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap"
+        },
+        {
+          "selector": "[data-el-id=\"f484e06\"]",
+          "declarations": "background-color:var(--e-global-color-044ef24)"
+        }
+      ],
+      "elements": [
+        {
+          "id": "afe2ff9",
+          "elType": "widget",
+          "widgetType": "blockquote",
+          "skin": "default",
+          "settings": {
+            "_animation": "fadeInUp",
+            "blockquote_content": "At Jennings Custom Homes, we believe that open communication, transparency, and a commitment to excellence are the keys to a successful home-building experience. Our team will be with you every step of the way, ensuring that your dream home exceeds your expectations in every way.",
+            "author_name": "Sam Jennings",
+            "blockquote_skin": "quotation",
+            "alignment": "center"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-afe2ff9",
+            "elementor-blockquote--skin-quotation",
+            "elementor-blockquote--align-center",
+            "elementor-blockquote--button-color-official",
+            "elementor-invisible",
+            "elementor-widget",
+            "elementor-widget-blockquote"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"afe2ff9\"] .elementor-blockquote:before",
+              "declarations": "color:var(--e-global-color-primary);font-size:calc(1px*100)"
+            }
+          ],
+          "elements": []
+        }
+      ]
+    }
+  ],
+  "scopedCss": []
+}

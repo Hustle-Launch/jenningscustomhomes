@@ -1,0 +1,1601 @@
+{
+  "documentId": "footer:33",
+  "postId": 33,
+  "slug": "footer-33",
+  "title": "footer-33",
+  "docType": "footer",
+  "kitId": 4,
+  "sourceMode": "live-dom",
+  "pageSettings": {
+    "template": "default"
+  },
+  "seo": {
+    "title": "footer-33",
+    "description": "",
+    "sourcePlugin": "live-dom"
+  },
+  "elements": [
+    {
+      "id": "da6c275",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "full"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-da6c275",
+        "e-con-full",
+        "e-flex",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"da6c275\"]",
+          "declarations": "--display:flex;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+        }
+      ],
+      "elements": [
+        {
+          "id": "6db3b4d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "background_background": "classic",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "_element_id": "footer-badges"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-6db3b4d",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"6db3b4d\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--padding-top:42px;--padding-bottom:42px;--padding-left:21px;--padding-right:21px"
+            },
+            {
+              "selector": "[data-el-id=\"6db3b4d\"]",
+              "declarations": "background-color:#D6D6D6"
+            }
+          ],
+          "elements": [
+            {
+              "id": "0318f4d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "boxed"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-0318f4d",
+                "e-flex",
+                "e-con-boxed",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"0318f4d\"]",
+                  "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "435752a",
+                  "elType": "widget",
+                  "widgetType": "nested-carousel",
+                  "skin": "default",
+                  "settings": {
+                    "carousel_items": [
+                      {
+                        "slide_title": "Slide #1",
+                        "_id": "8e6dbec"
+                      },
+                      {
+                        "slide_title": "Slide #2",
+                        "_id": "ed7303b"
+                      }
+                    ],
+                    "slides_to_show": "1",
+                    "slides_to_scroll": "1",
+                    "slides_to_show_tablet": "2",
+                    "slides_to_show_mobile": "1",
+                    "autoplay": "yes",
+                    "autoplay_speed": 5000,
+                    "pause_on_hover": "yes",
+                    "pause_on_interaction": "yes",
+                    "infinite": "yes",
+                    "speed": 500,
+                    "offset_sides": "none",
+                    "image_spacing_custom": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "image_spacing_custom_tablet": {
+                      "unit": "px",
+                      "size": "",
+                      "sizes": []
+                    },
+                    "image_spacing_custom_mobile": {
+                      "unit": "px",
+                      "size": "",
+                      "sizes": []
+                    }
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-435752a",
+                    "elementor-widget",
+                    "elementor-widget-n-carousel"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"435752a\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:1;--e-n-carousel-swiper-slides-gap:10px;--e-n-carousel-slide-height:auto;--e-n-carousel-slide-container-height:100%"
+                    },
+                    {
+                      "selector": "[data-el-id=\"435752a\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:2",
+                      "media": "(max-width:1024px)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"435752a\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:1",
+                      "media": "(max-width:767px)"
+                    }
+                  ],
+                  "elements": [
+                    {
+                      "id": "6ff82c8",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "boxed"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-6ff82c8",
+                        "e-flex",
+                        "e-con-boxed",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"6ff82c8\"]",
+                          "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "19beaab",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "skin": "default",
+                          "settings": {
+                            "image": {
+                              "url": "/images/opt/bbb-a-plus-square-blue.webp",
+                              "alt": "",
+                              "width": 1024,
+                              "height": 1024
+                            }
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-19beaab",
+                            "elementor-widget",
+                            "elementor-widget-image"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"19beaab\"] img",
+                              "declarations": "height:100px;object-fit:contain;object-position:center center"
+                            }
+                          ],
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "5117b2f",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "boxed"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-5117b2f",
+                        "e-flex",
+                        "e-con-boxed",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"5117b2f\"]",
+                          "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "d085dc8",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "skin": "default",
+                          "settings": {
+                            "_position": "absolute",
+                            "header_size": "div",
+                            "title": "2026"
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-d085dc8",
+                            "elementor-widget__width-inherit",
+                            "elementor-absolute",
+                            "elementor-widget",
+                            "elementor-widget-heading"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"d085dc8\"]",
+                              "declarations": "width:100%;max-width:100%;text-align:center"
+                            },
+                            {
+                              "selector": "[data-el-id=\"d085dc8\"]",
+                              "declarations": "--align-self:stretch;--flex-grow:1;--flex-shrink:0"
+                            },
+                            {
+                              "selector": "body:not(.rtl) [data-el-id=\"d085dc8\"]",
+                              "declarations": "left:0px"
+                            },
+                            {
+                              "selector": "body.rtl [data-el-id=\"d085dc8\"]",
+                              "declarations": "right:0px"
+                            },
+                            {
+                              "selector": "[data-el-id=\"d085dc8\"] .elementor-heading-title",
+                              "declarations": "font-size:21px;font-weight:600;color:var(--e-global-color-044ef24)"
+                            }
+                          ],
+                          "elements": []
+                        },
+                        {
+                          "id": "7870b1e",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "skin": "default",
+                          "settings": {
+                            "image": {
+                              "url": "/images/opt/ANGI-Super-Service-Award.webp",
+                              "alt": "",
+                              "width": 1024,
+                              "height": 967
+                            }
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-7870b1e",
+                            "elementor-widget",
+                            "elementor-widget-image"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"7870b1e\"] img",
+                              "declarations": "height:100px;object-fit:contain;object-position:center center"
+                            }
+                          ],
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "abb8eba",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-abb8eba",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"abb8eba\"]",
+                  "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "ac6f572",
+                  "elType": "widget",
+                  "widgetType": "nested-carousel",
+                  "skin": "default",
+                  "settings": {
+                    "carousel_items": [
+                      {
+                        "slide_title": "Slide #1",
+                        "_id": "6b51932"
+                      },
+                      {
+                        "slide_title": "Slide #2",
+                        "_id": "12bf394"
+                      }
+                    ],
+                    "slides_to_show": "1",
+                    "slides_to_scroll": "1",
+                    "slides_to_show_tablet": "2",
+                    "slides_to_show_mobile": "1",
+                    "autoplay": "yes",
+                    "autoplay_speed": 5000,
+                    "pause_on_hover": "yes",
+                    "pause_on_interaction": "yes",
+                    "infinite": "yes",
+                    "speed": 500,
+                    "offset_sides": "none",
+                    "image_spacing_custom": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "image_spacing_custom_tablet": {
+                      "unit": "px",
+                      "size": "",
+                      "sizes": []
+                    },
+                    "image_spacing_custom_mobile": {
+                      "unit": "px",
+                      "size": "",
+                      "sizes": []
+                    }
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-ac6f572",
+                    "elementor-widget",
+                    "elementor-widget-n-carousel"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"ac6f572\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:1;--e-n-carousel-swiper-slides-gap:10px;--e-n-carousel-slide-height:auto;--e-n-carousel-slide-container-height:100%"
+                    },
+                    {
+                      "selector": "[data-el-id=\"ac6f572\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:2",
+                      "media": "(max-width:1024px)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"ac6f572\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:1",
+                      "media": "(max-width:767px)"
+                    }
+                  ],
+                  "elements": [
+                    {
+                      "id": "6084b43",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "boxed"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-6084b43",
+                        "e-flex",
+                        "e-con-boxed",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"6084b43\"]",
+                          "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "d7772ab",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "skin": "default",
+                          "settings": {
+                            "image": {
+                              "url": "/images/opt/nhba-logo.webp",
+                              "alt": "",
+                              "width": 500,
+                              "height": 500
+                            }
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-d7772ab",
+                            "elementor-widget",
+                            "elementor-widget-image"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"d7772ab\"] img",
+                              "declarations": "height:100px;object-fit:contain;object-position:center center"
+                            }
+                          ],
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "27ea4dd",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "boxed"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-27ea4dd",
+                        "e-flex",
+                        "e-con-boxed",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"27ea4dd\"]",
+                          "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "545ce62",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "skin": "default",
+                          "settings": {
+                            "image": {
+                              "url": "/images/opt/SMHBA-logo.webp",
+                              "alt": "",
+                              "width": 533,
+                              "height": 139
+                            }
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-545ce62",
+                            "elementor-widget",
+                            "elementor-widget-image"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"545ce62\"] img",
+                              "declarations": "height:100px;object-fit:contain;object-position:center center"
+                            }
+                          ],
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "d5ea65f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-d5ea65f",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"d5ea65f\"]",
+                  "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "577aeee",
+                  "elType": "widget",
+                  "widgetType": "nested-carousel",
+                  "skin": "default",
+                  "settings": {
+                    "carousel_items": [
+                      {
+                        "slide_title": "Slide #1",
+                        "_id": "0adf031"
+                      },
+                      {
+                        "slide_title": "Slide #1",
+                        "_id": "42ded59"
+                      },
+                      {
+                        "slide_title": "Slide #2",
+                        "_id": "cf3cd5f"
+                      }
+                    ],
+                    "slides_to_show": "1",
+                    "slides_to_scroll": "1",
+                    "slides_to_show_tablet": "2",
+                    "slides_to_show_mobile": "1",
+                    "autoplay": "yes",
+                    "autoplay_speed": 5000,
+                    "pause_on_hover": "yes",
+                    "pause_on_interaction": "yes",
+                    "infinite": "yes",
+                    "speed": 500,
+                    "offset_sides": "none",
+                    "image_spacing_custom": {
+                      "unit": "px",
+                      "size": 10,
+                      "sizes": []
+                    },
+                    "image_spacing_custom_tablet": {
+                      "unit": "px",
+                      "size": "",
+                      "sizes": []
+                    },
+                    "image_spacing_custom_mobile": {
+                      "unit": "px",
+                      "size": "",
+                      "sizes": []
+                    }
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-577aeee",
+                    "elementor-widget",
+                    "elementor-widget-n-carousel"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"577aeee\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:1;--e-n-carousel-swiper-slides-gap:10px;--e-n-carousel-slide-height:auto;--e-n-carousel-slide-container-height:100%"
+                    },
+                    {
+                      "selector": "[data-el-id=\"577aeee\"] > [data-el-part=\"widget-container\"]",
+                      "declarations": "padding:0px 0px 0px 0px"
+                    },
+                    {
+                      "selector": "[data-el-id=\"577aeee\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:2",
+                      "media": "(max-width:1024px)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"577aeee\"]",
+                      "declarations": "--e-n-carousel-swiper-slides-to-display:1",
+                      "media": "(max-width:767px)"
+                    }
+                  ],
+                  "elements": [
+                    {
+                      "id": "d945669",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "full"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-d945669",
+                        "e-con-full",
+                        "e-flex",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"d945669\"]",
+                          "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "bb0ed87",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "skin": "default",
+                          "settings": {
+                            "header_size": "div",
+                            "title": "Highlands, NC"
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-bb0ed87",
+                            "elementor-widget",
+                            "elementor-widget-heading"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"bb0ed87\"]",
+                              "declarations": "text-align:center"
+                            },
+                            {
+                              "selector": "[data-el-id=\"bb0ed87\"] .elementor-heading-title",
+                              "declarations": "font-family:\"Georgia\",sans-serif;font-size:1.6em;font-weight:400"
+                            }
+                          ],
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "9808974",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "full"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-9808974",
+                        "e-con-full",
+                        "e-flex",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"9808974\"]",
+                          "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "9941e2f",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "skin": "default",
+                          "settings": {
+                            "header_size": "div",
+                            "title": "Macon County, NC"
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-9941e2f",
+                            "elementor-widget",
+                            "elementor-widget-heading"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"9941e2f\"]",
+                              "declarations": "text-align:center"
+                            },
+                            {
+                              "selector": "[data-el-id=\"9941e2f\"] .elementor-heading-title",
+                              "declarations": "font-family:\"Georgia\",sans-serif;font-size:1.6em;font-weight:400"
+                            }
+                          ],
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "bb93526",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "container_type": "flex",
+                        "content_width": "full"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-bb93526",
+                        "e-con-full",
+                        "e-flex",
+                        "e-con",
+                        "e-child"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"bb93526\"]",
+                          "declarations": "--display:flex;--justify-content:center;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                        }
+                      ],
+                      "elements": [
+                        {
+                          "id": "a52658c",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "skin": "default",
+                          "settings": {
+                            "header_size": "div",
+                            "title": "Jackson County, NC"
+                          },
+                          "cssClasses": [
+                            "elementor-element",
+                            "elementor-element-a52658c",
+                            "elementor-widget",
+                            "elementor-widget-heading"
+                          ],
+                          "scopedCss": [
+                            {
+                              "selector": "[data-el-id=\"a52658c\"]",
+                              "declarations": "text-align:center"
+                            },
+                            {
+                              "selector": "[data-el-id=\"a52658c\"] .elementor-heading-title",
+                              "declarations": "font-family:\"Georgia\",sans-serif;font-size:1.6em;font-weight:400"
+                            }
+                          ],
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "21b7096",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "skin": "default",
+                  "settings": {
+                    "image": {
+                      "url": "/images/opt/Chamber.webp",
+                      "alt": "",
+                      "width": 1024,
+                      "height": 376
+                    }
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-21b7096",
+                    "elementor-widget",
+                    "elementor-widget-image"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"21b7096\"] img",
+                      "declarations": "height:100px;object-fit:contain;object-position:center center"
+                    }
+                  ],
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fc79644",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "background_background": "classic",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "_element_id": "footer-contact"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-fc79644",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"fc79644\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:flex-end;--padding-top:42px;--padding-bottom:42px;--padding-left:21px;--padding-right:21px"
+            },
+            {
+              "selector": "[data-el-id=\"fc79644\"]",
+              "declarations": "background-color:var(--e-global-color-044ef24)"
+            }
+          ],
+          "elements": [
+            {
+              "id": "253605f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-253605f",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"253605f\"]",
+                  "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                },
+                {
+                  "selector": "[data-el-id=\"253605f\"][data-el-type=\"container\"]",
+                  "declarations": "--flex-grow:0;--flex-shrink:0"
+                },
+                {
+                  "selector": "[data-el-id=\"253605f\"]",
+                  "declarations": "--width:50%",
+                  "media": "(min-width:768px)"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "b1d13ff",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "skin": "default",
+                  "settings": {
+                    "header_size": "h2",
+                    "title": "Let's Talk…"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-b1d13ff",
+                    "elementor-widget",
+                    "elementor-widget-heading"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"b1d13ff\"] .elementor-heading-title",
+                      "declarations": "font-family:var(--e-global-typography-secondary-font-family),sans-serif;font-weight:var(--e-global-typography-secondary-font-weight);line-height:var(--e-global-typography-secondary-line-height)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"b1d13ff\"] .elementor-heading-title",
+                      "declarations": "line-height:var(--e-global-typography-secondary-line-height)",
+                      "media": "(max-width:1024px)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"b1d13ff\"] .elementor-heading-title",
+                      "declarations": "line-height:var(--e-global-typography-secondary-line-height)",
+                      "media": "(max-width:767px)"
+                    }
+                  ],
+                  "elements": []
+                },
+                {
+                  "id": "c72f79e",
+                  "elType": "widget",
+                  "widgetType": "form",
+                  "skin": "default",
+                  "settings": {
+                    "step_next_label": "Next",
+                    "step_previous_label": "Previous",
+                    "button_width": "100",
+                    "step_type": "number_text",
+                    "step_icon_shape": "circle",
+                    "form_name": "Contact",
+                    "form_id": "contact",
+                    "form_fields": [
+                      {
+                        "_id": "field_0",
+                        "custom_id": "name",
+                        "field_type": "text",
+                        "field_label": "Name",
+                        "placeholder": "Name",
+                        "required": false
+                      },
+                      {
+                        "_id": "field_1",
+                        "custom_id": "field_9d902d5",
+                        "field_type": "tel",
+                        "field_label": "Phone",
+                        "placeholder": "Phone",
+                        "required": false
+                      },
+                      {
+                        "_id": "field_2",
+                        "custom_id": "email",
+                        "field_type": "email",
+                        "field_label": "Email",
+                        "placeholder": "Email *",
+                        "required": true
+                      },
+                      {
+                        "_id": "field_3",
+                        "custom_id": "message",
+                        "field_type": "textarea",
+                        "field_label": "Message",
+                        "placeholder": "Message",
+                        "required": false
+                      }
+                    ],
+                    "button_text": "Get Started",
+                    "selected_button_icon": {
+                      "value": "e-font-icon-svg e-fas-comments"
+                    }
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-c72f79e",
+                    "elementor-button-align-end",
+                    "elementor-widget",
+                    "elementor-widget-form"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-button-content-wrapper",
+                      "declarations": "flex-direction:row"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-field-group",
+                      "declarations": "padding-right:calc(10px/2);padding-left:calc(10px/2);margin-bottom:10px"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-form-fields-wrapper",
+                      "declarations": "margin-left:calc(-10px/2);margin-right:calc(-10px/2);margin-bottom:-10px"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-field-group.recaptcha_v3-bottomleft, [data-el-id=\"c72f79e\"] .elementor-field-group.recaptcha_v3-bottomright",
+                      "declarations": "margin-bottom:0"
+                    },
+                    {
+                      "selector": "body.rtl [data-el-id=\"c72f79e\"] .elementor-labels-inline .elementor-field-group > label",
+                      "declarations": "padding-left:0px"
+                    },
+                    {
+                      "selector": "body:not(.rtl) [data-el-id=\"c72f79e\"] .elementor-labels-inline .elementor-field-group > label",
+                      "declarations": "padding-right:0px"
+                    },
+                    {
+                      "selector": "body [data-el-id=\"c72f79e\"] .elementor-labels-above .elementor-field-group > label",
+                      "declarations": "padding-bottom:0px"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-field-type-html",
+                      "declarations": "padding-bottom:0px"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-field-group:not(.elementor-field-type-upload) .elementor-field:not(.elementor-select-wrapper)",
+                      "declarations": "background-color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-field-group .elementor-select-wrapper select",
+                      "declarations": "background-color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .e-form__buttons__wrapper__button-next",
+                      "declarations": "color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-button[type=\"submit\"]",
+                      "declarations": "color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-button[type=\"submit\"] svg *",
+                      "declarations": "fill:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .e-form__buttons__wrapper__button-previous",
+                      "declarations": "color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .e-form__buttons__wrapper__button-next:hover",
+                      "declarations": "color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-button[type=\"submit\"]:hover",
+                      "declarations": "color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .elementor-button[type=\"submit\"]:hover svg *",
+                      "declarations": "fill:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"] .e-form__buttons__wrapper__button-previous:hover",
+                      "declarations": "color:#ffffff"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c72f79e\"]",
+                      "declarations": "--e-form-steps-indicators-spacing:20px;--e-form-steps-indicator-padding:30px;--e-form-steps-indicator-inactive-secondary-color:#ffffff;--e-form-steps-indicator-active-secondary-color:#ffffff;--e-form-steps-indicator-completed-secondary-color:#ffffff;--e-form-steps-divider-width:1px;--e-form-steps-divider-gap:10px"
+                    }
+                  ],
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "07ccb00",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-07ccb00",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"07ccb00\"]",
+                  "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                },
+                {
+                  "selector": "[data-el-id=\"07ccb00\"]",
+                  "declarations": "--width:50%",
+                  "media": "(min-width:768px)"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "0e3b212",
+                  "elType": "widget",
+                  "widgetType": "google_maps",
+                  "skin": "default",
+                  "settings": {
+                    "embed_url": "https://maps.google.com/maps?q=Jennings%20Custom%20Homes&t=m&z=10&output=embed&iwloc=near",
+                    "address": "Jennings Custom Homes"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-0e3b212",
+                    "elementor-widget",
+                    "elementor-widget-google_maps"
+                  ],
+                  "scopedCss": [],
+                  "elements": []
+                },
+                {
+                  "id": "0afb807",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "container_type": "flex",
+                    "content_width": "full"
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-0afb807",
+                    "e-con-full",
+                    "e-flex",
+                    "e-con",
+                    "e-child"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"0afb807\"]",
+                      "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:center;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                    }
+                  ],
+                  "elements": [
+                    {
+                      "id": "163e32b",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "skin": "default",
+                      "settings": {
+                        "text": "Call",
+                        "button_css_id": "phone-footer",
+                        "selected_icon": {
+                          "value": "e-font-icon-svg e-fas-phone-alt"
+                        },
+                        "size": "sm",
+                        "link": {
+                          "url": "tel:+18287432307"
+                        }
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-163e32b",
+                        "elementor-align-justify",
+                        "elementor-widget",
+                        "elementor-widget-button"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"163e32b\"] .elementor-button",
+                          "declarations": "background-color:var(--e-global-color-primary)"
+                        },
+                        {
+                          "selector": "[data-el-id=\"163e32b\"] .elementor-button:hover, [data-el-id=\"163e32b\"] .elementor-button:focus",
+                          "declarations": "background-color:#003666"
+                        },
+                        {
+                          "selector": "[data-el-id=\"163e32b\"]",
+                          "declarations": "--flex-grow:1;--flex-shrink:0"
+                        },
+                        {
+                          "selector": "[data-el-id=\"163e32b\"] .elementor-button-content-wrapper",
+                          "declarations": "flex-direction:row"
+                        },
+                        {
+                          "selector": "[data-el-id=\"163e32b\"] .elementor-button .elementor-button-content-wrapper",
+                          "declarations": "gap:0em"
+                        }
+                      ],
+                      "elements": []
+                    },
+                    {
+                      "id": "a44f75c",
+                      "elType": "widget",
+                      "widgetType": "button",
+                      "skin": "default",
+                      "settings": {
+                        "text": "Email",
+                        "link": {
+                          "url": "mailto:sam@jenningscustomhomes.com",
+                          "is_external": false
+                        },
+                        "selected_icon": {
+                          "value": "e-font-icon-svg e-fas-paper-plane"
+                        },
+                        "size": "sm"
+                      },
+                      "cssClasses": [
+                        "elementor-element",
+                        "elementor-element-a44f75c",
+                        "elementor-align-justify",
+                        "elementor-widget",
+                        "elementor-widget-button"
+                      ],
+                      "scopedCss": [
+                        {
+                          "selector": "[data-el-id=\"a44f75c\"] .elementor-button",
+                          "declarations": "background-color:var(--e-global-color-primary)"
+                        },
+                        {
+                          "selector": "[data-el-id=\"a44f75c\"] .elementor-button:hover, [data-el-id=\"a44f75c\"] .elementor-button:focus",
+                          "declarations": "background-color:#003666"
+                        },
+                        {
+                          "selector": "[data-el-id=\"a44f75c\"]",
+                          "declarations": "--flex-grow:1;--flex-shrink:0"
+                        },
+                        {
+                          "selector": "[data-el-id=\"a44f75c\"] .elementor-button-content-wrapper",
+                          "declarations": "flex-direction:row"
+                        }
+                      ],
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d21300f",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "background_background": "classic",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "_element_id": "footer-spread"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-d21300f",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"d21300f\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:stretch;--padding-top:2em;--padding-bottom:2em;--padding-left:1em;--padding-right:1em"
+            },
+            {
+              "selector": "[data-el-id=\"d21300f\"]",
+              "declarations": "background-color:var(--e-global-color-primary)"
+            }
+          ],
+          "elements": [
+            {
+              "id": "26b4da2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-26b4da2",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"26b4da2\"]",
+                  "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                },
+                {
+                  "selector": "[data-el-id=\"26b4da2\"]",
+                  "declarations": "--width:75%",
+                  "media": "(min-width:768px)"
+                },
+                {
+                  "selector": "[data-el-id=\"26b4da2\"]",
+                  "declarations": "filter:brightness(100)"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "23d52a5",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "skin": "default",
+                  "settings": {
+                    "image": {
+                      "url": "/images/JCH-Logo.svg",
+                      "alt": "",
+                      "width": 2312,
+                      "height": 1048
+                    },
+                    "link": {
+                      "url": "/",
+                      "is_external": false
+                    }
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-23d52a5",
+                    "elementor-widget",
+                    "elementor-widget-image"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"23d52a5\"]",
+                      "declarations": "text-align:start"
+                    },
+                    {
+                      "selector": "[data-el-id=\"23d52a5\"] img",
+                      "declarations": "width:100%;height:80px;object-fit:contain;object-position:center center;filter:brightness(200%) contrast(0%) saturate(0%) blur(0px) hue-rotate(0deg)"
+                    }
+                  ],
+                  "elements": []
+                },
+                {
+                  "id": "97088b2",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "skin": "default",
+                  "settings": {
+                    "editor": "At Jennings Custom Homes, we specialize in crafting bespoke luxury homes that reflect your unique vision and lifestyle. With over two decades of experience, our dedicated team combines unparalleled craftsmanship, integrity, and personalized service to bring your dream home to life. Whether you’re looking to build a cozy mountain retreat or a grand estate, we are here to guide you through every step of the process. Contact us today to start your journey towards a home that is truly yours."
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-97088b2",
+                    "elementor-widget",
+                    "elementor-widget-text-editor"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"97088b2\"]",
+                      "declarations": "color:var(--e-global-color-044ef24)"
+                    }
+                  ],
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "0a6b464",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-0a6b464",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"0a6b464\"]",
+                  "declarations": "--display:flex;--justify-content:space-between;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                },
+                {
+                  "selector": "[data-el-id=\"0a6b464\"]",
+                  "declarations": "--width:fit-content",
+                  "media": "(min-width:768px)"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "4a6307b",
+                  "elType": "widget",
+                  "widgetType": "sitemap",
+                  "skin": "default",
+                  "settings": {
+                    "sitemap_items": [
+                      {
+                        "title": "",
+                        "links": [
+                          {
+                            "label": "Home",
+                            "url": "/"
+                          },
+                          {
+                            "label": "About",
+                            "url": "/about/"
+                          },
+                          {
+                            "label": "Process",
+                            "url": "/home-building-process/"
+                          },
+                          {
+                            "label": "Projects",
+                            "url": "/builder-projects/"
+                          },
+                          {
+                            "label": "Contact",
+                            "url": "/contact/"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-4a6307b",
+                    "elementor-widget",
+                    "elementor-widget-sitemap"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"4a6307b\"] .elementor-sitemap-section",
+                      "declarations": "flex-basis:calc(1/1*100%);padding:0px 0px 0px 0px"
+                    },
+                    {
+                      "selector": "body:not(.rtl) [data-el-id=\"4a6307b\"] .elementor-sitemap-section ul",
+                      "declarations": "margin-left:0px"
+                    },
+                    {
+                      "selector": "body.rtl [data-el-id=\"4a6307b\"] .elementor-sitemap-section ul",
+                      "declarations": "margin-right:0px"
+                    },
+                    {
+                      "selector": "[data-el-id=\"4a6307b\"] .elementor-sitemap-title",
+                      "declarations": "color:var(--e-global-color-044ef24)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"4a6307b\"] .elementor-sitemap-item, [data-el-id=\"4a6307b\"] span.elementor-sitemap-list, [data-el-id=\"4a6307b\"] .elementor-sitemap-item a",
+                      "declarations": "color:var(--e-global-color-044ef24)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"4a6307b\"] .elementor-sitemap-item",
+                      "declarations": "color:var(--e-global-color-044ef24)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"4a6307b\"] .elementor-sitemap-list, [data-el-id=\"4a6307b\"] .elementor-sitemap-list .children",
+                      "declarations": "list-style-type:disc"
+                    },
+                    {
+                      "selector": "[data-el-id=\"4a6307b\"] .elementor-sitemap-section",
+                      "declarations": "flex-basis:calc(1/2*100%)",
+                      "media": "(max-width:1024px)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"4a6307b\"] .elementor-sitemap-section",
+                      "declarations": "flex-basis:calc(1/1*100%)",
+                      "media": "(max-width:767px)"
+                    }
+                  ],
+                  "elements": []
+                },
+                {
+                  "id": "d5ed4a7",
+                  "elType": "widget",
+                  "widgetType": "social-icons",
+                  "skin": "default",
+                  "settings": {
+                    "social_icon_list": [
+                      {
+                        "_id": "social_0",
+                        "name": "Facebook",
+                        "social_icon": {
+                          "value": "facebook"
+                        },
+                        "link": {
+                          "url": "#",
+                          "is_external": true
+                        }
+                      },
+                      {
+                        "_id": "social_1",
+                        "name": "Instagram",
+                        "social_icon": {
+                          "value": "instagram"
+                        },
+                        "link": {
+                          "url": "#",
+                          "is_external": true
+                        }
+                      },
+                      {
+                        "_id": "social_2",
+                        "name": "Youtube",
+                        "social_icon": {
+                          "value": "youtube"
+                        },
+                        "link": {
+                          "url": "#",
+                          "is_external": true
+                        }
+                      },
+                      {
+                        "_id": "social_3",
+                        "name": "Store",
+                        "social_icon": {
+                          "value": "store"
+                        },
+                        "link": {
+                          "url": "#",
+                          "is_external": true
+                        }
+                      }
+                    ]
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-d5ed4a7",
+                    "elementor-shape-circle",
+                    "e-grid-align-left",
+                    "elementor-grid-0",
+                    "elementor-widget",
+                    "elementor-widget-social-icons"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"d5ed4a7\"]",
+                      "declarations": "--grid-template-columns:repeat(0, auto);--icon-size:21px;--grid-column-gap:1em;--grid-row-gap:1em"
+                    },
+                    {
+                      "selector": "[data-el-id=\"d5ed4a7\"] [data-el-part=\"widget-container\"]",
+                      "declarations": "text-align:left"
+                    },
+                    {
+                      "selector": "[data-el-id=\"d5ed4a7\"] > [data-el-part=\"widget-container\"]",
+                      "declarations": "margin:0px 0px 0px 0px;padding:0px 0px 0px 0px"
+                    },
+                    {
+                      "selector": "[data-el-id=\"d5ed4a7\"] .elementor-social-icon",
+                      "declarations": "background-color:#FFFFFF00;--icon-padding:1em;border-style:none"
+                    },
+                    {
+                      "selector": "[data-el-id=\"d5ed4a7\"] .elementor-social-icon i",
+                      "declarations": "color:var(--e-global-color-044ef24)"
+                    },
+                    {
+                      "selector": "[data-el-id=\"d5ed4a7\"] .elementor-social-icon svg",
+                      "declarations": "fill:var(--e-global-color-044ef24)"
+                    }
+                  ],
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "12db497",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "background_background": "classic",
+            "container_type": "flex",
+            "content_width": "boxed",
+            "_element_id": "footer-copyright"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-12db497",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"12db497\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--justify-content:center;--align-items:center;--padding-top:1em;--padding-bottom:1em;--padding-left:1em;--padding-right:1em"
+            },
+            {
+              "selector": "[data-el-id=\"12db497\"]",
+              "declarations": "background-color:#003666"
+            }
+          ],
+          "elements": [
+            {
+              "id": "e3331b0",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "skin": "default",
+              "settings": {
+                "editor": "Copyright © 2026 Jennings Custom Homes,"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-e3331b0",
+                "elementor-widget__width-auto",
+                "elementor-widget",
+                "elementor-widget-text-editor"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"e3331b0\"]",
+                  "declarations": "width:auto;max-width:auto;text-align:center;font-size:0.8em;color:var(--e-global-color-044ef24)"
+                }
+              ],
+              "elements": []
+            },
+            {
+              "id": "fb6b94b",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "skin": "default",
+              "settings": {
+                "editor": "<p><em>All Rights Reserved,</em> <a href=\"/sitemap.xml\">Sitemap</a> | <a href=\"https://www.hustlelaunch.com/\">Web Design</a> + <a href=\"https://www.hustlelaunch.com/\">Marketing</a> by Hustle Launch</p>"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-fb6b94b",
+                "elementor-widget__width-auto",
+                "elementor-widget",
+                "elementor-widget-text-editor"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"fb6b94b\"]",
+                  "declarations": "width:auto;max-width:auto;text-align:center;font-size:0.8em;color:var(--e-global-color-044ef24)"
+                },
+                {
+                  "selector": "[data-el-id=\"fb6b94b\"] a",
+                  "declarations": "color:white"
+                }
+              ],
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scopedCss": []
+}

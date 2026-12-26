@@ -1,48 +1,46 @@
 {
-	"folders": [
-		{
-			"path": "."
-		}
-	],
-	"settings": {
-		"supermaven.allowGitignore": true,
-		"files.watcherExclude": {
-			"**/.output/**": true,
-			"**/.nitro/**": true,
-			"**/.tanstack/**": true,
-			"**/.convex/**": true,
-			"**/.vite/**": true,
-			"**/.cache/**": true,
-			"**/.turbo/**": true,
-			"**/dist/**": true,
-			"**/coverage/**": true,
-			"**/reference/**": true,
-			"**/public/media/**": true,
-			"**/wp-admin/**": true,
-			"**/wp-includes/**": true,
-			"**/wp-content/**": true
-		},
-		"search.exclude": {
-			"**/.output": true,
-			"**/.nitro": true,
-			"**/.tanstack": true,
-			"**/.convex": true,
-			"**/.vite": true,
-			"**/.cache": true,
-			"**/.turbo": true,
-			"**/dist": true,
-			"**/coverage": true,
-			"**/reference": true,
-			"**/public/media": true,
-			"**/package-lock.json": true,
-			"**/wp-admin": true,
-			"**/wp-includes": true,
-			"**/wp-content": true
-		}
-	},
-	"extensions": {
-		"recommendations": [
-			"supermaven.supermaven"
-		]
-	}
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "supermaven.allowGitignore": true,
+    "files.watcherExclude": {
+      "**/.output/**": true,
+      "**/.nitro/**": true,
+      "**/.tanstack/**": true,
+      "**/.convex/**": true,
+      "**/.vite/**": true,
+      "**/.cache/**": true,
+      "**/.turbo/**": true,
+      "**/dist/**": true,
+      "**/coverage/**": true,
+      "**/reference/**": true,
+      "**/public/media/**": true,
+      "**/wp-admin/**": true,
+      "**/wp-includes/**": true,
+      "**/wp-content/**": true
+    },
+    "search.exclude": {
+      "**/.output": true,
+      "**/.nitro": true,
+      "**/.tanstack": true,
+      "**/.convex": true,
+      "**/.vite": true,
+      "**/.cache": true,
+      "**/.turbo": true,
+      "**/dist": true,
+      "**/coverage": true,
+      "**/reference": true,
+      "**/public/media": true,
+      "**/package-lock.json": true,
+      "**/wp-admin": true,
+      "**/wp-includes": true,
+      "**/wp-content": true
+    }
+  },
+  "extensions": {
+    "recommendations": ["supermaven.supermaven"]
+  }
 }

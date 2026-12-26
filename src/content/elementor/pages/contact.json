@@ -1,0 +1,202 @@
+{
+  "documentId": "wp-page:269",
+  "postId": 269,
+  "slug": "contact",
+  "title": "Contact – Jennings Custom Homes",
+  "docType": "wp-page",
+  "kitId": 4,
+  "sourceMode": "live-dom",
+  "pageSettings": {
+    "template": "default"
+  },
+  "seo": {
+    "title": "Contact – Jennings Custom Homes",
+    "description": "",
+    "canonical": "https://www.jenningscustomhomes.com/contact/",
+    "robots": "max-image-preview:large",
+    "sourcePlugin": "live-dom"
+  },
+  "elements": [
+    {
+      "id": "76287845",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "flex",
+        "content_width": "boxed"
+      },
+      "cssClasses": [
+        "elementor-element",
+        "elementor-element-76287845",
+        "e-flex",
+        "e-con-boxed",
+        "e-con",
+        "e-parent"
+      ],
+      "scopedCss": [
+        {
+          "selector": "[data-el-id=\"76287845\"]",
+          "declarations": "--display:flex"
+        }
+      ],
+      "elements": [
+        {
+          "id": "f90f46a",
+          "elType": "widget",
+          "widgetType": "heading",
+          "skin": "default",
+          "settings": {
+            "header_size": "h2",
+            "title": "Contact Jennings Custom Homes"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-f90f46a",
+            "elementor-widget",
+            "elementor-widget-heading"
+          ],
+          "scopedCss": [],
+          "elements": []
+        },
+        {
+          "id": "2d6ed98",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "boxed"
+          },
+          "cssClasses": [
+            "elementor-element",
+            "elementor-element-2d6ed98",
+            "e-flex",
+            "e-con-boxed",
+            "e-con",
+            "e-child"
+          ],
+          "scopedCss": [
+            {
+              "selector": "[data-el-id=\"2d6ed98\"]",
+              "declarations": "--display:flex;--flex-direction:row;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--align-items:center;--gap:2em 2em;--row-gap:2em;--column-gap:2em;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+            }
+          ],
+          "elements": [
+            {
+              "id": "ea619c7",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-ea619c7",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"ea619c7\"]",
+                  "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                },
+                {
+                  "selector": "[data-el-id=\"ea619c7\"]",
+                  "declarations": "--width:33.333%",
+                  "media": "(min-width:768px)"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "c678aa5",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "skin": "default",
+                  "settings": {
+                    "image": {
+                      "url": "/images/opt/Custom-Luxury-Home-Builder-Highlands-NC-Jennings-Custom-Homes-Team-4.webp",
+                      "alt": "Custom Luxury Home Builder Highlands, NC Jennings Custom Homes Team",
+                      "width": 539,
+                      "height": 540
+                    }
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-c678aa5",
+                    "elementor-widget",
+                    "elementor-widget-image"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"c678aa5\"] > [data-el-part=\"widget-container\"]",
+                      "declarations": "border-style:none"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c678aa5\"]",
+                      "declarations": "text-align:center"
+                    },
+                    {
+                      "selector": "[data-el-id=\"c678aa5\"] img",
+                      "declarations": "width:100%;filter:brightness(144%) contrast(102%) saturate(113%) blur(0px) hue-rotate(0deg);border-style:solid;border-width:7px 7px 7px 7px;border-color:var(--e-global-color-044ef24);border-radius:50em 50em 50em 50em;box-shadow:0px 20px 20px 0px rgba(0,0,0,0.27)"
+                    }
+                  ],
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "107ad6a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "container_type": "flex",
+                "content_width": "full"
+              },
+              "cssClasses": [
+                "elementor-element",
+                "elementor-element-107ad6a",
+                "e-con-full",
+                "e-flex",
+                "e-con",
+                "e-child"
+              ],
+              "scopedCss": [
+                {
+                  "selector": "[data-el-id=\"107ad6a\"]",
+                  "declarations": "--display:flex;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px"
+                }
+              ],
+              "elements": [
+                {
+                  "id": "6d5e0f36",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "skin": "default",
+                  "settings": {
+                    "editor": "At Jennings Custom Homes, we specialize in crafting bespoke luxury homes that reflect your unique vision and lifestyle. With over two decades of experience, our dedicated team combines unparalleled craftsmanship, integrity, and personalized service to bring your dream home to life. Whether you’re looking to build a cozy mountain retreat or a grand estate, we are here to guide you through every step of the process. Contact us today to start your journey towards a home that is truly yours."
+                  },
+                  "cssClasses": [
+                    "elementor-element",
+                    "elementor-element-6d5e0f36",
+                    "elementor-widget",
+                    "elementor-widget-text-editor"
+                  ],
+                  "scopedCss": [
+                    {
+                      "selector": "[data-el-id=\"6d5e0f36\"]",
+                      "declarations": "font-family:\"Helvetica\",sans-serif;font-size:1.3em;font-weight:400;line-height:1.382em"
+                    }
+                  ],
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "scopedCss": []
+}
