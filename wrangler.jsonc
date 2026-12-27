@@ -6,6 +6,16 @@
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
   "preview_urls": true,
+  "routes": [
+    {
+      "pattern": "jenningscustomhomes.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.jenningscustomhomes.com",
+      "custom_domain": true
+    }
+  ],
   "assets": {
     "binding": "ASSETS",
     "run_worker_first": [
